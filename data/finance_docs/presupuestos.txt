@@ -1,0 +1,256 @@
+GESTIÓN DE PRESUPUESTOS, APROBACIONES Y PROCESO DE COMPRAS
+Versión 3.5 | Vigente desde: enero 2024 | Área responsable: Dirección de Finanzas y Planificación
+
+===============================================================================
+INTRODUCCIÓN
+===============================================================================
+Este documento describe el ciclo presupuestario anual de la empresa, los tipos de presupuesto, los procesos de aprobación de gastos, el seguimiento de la ejecución presupuestaria, el proceso formal de compras (procurement) y los controles de cierre contable mensual. Aplica a todos los líderes de área y a los empleados que gestionan presupuestos o realizan compras corporativas.
+
+===============================================================================
+1. CICLO PRESUPUESTARIO ANUAL
+===============================================================================
+
+1.1 Calendario del Proceso Presupuestario
+El proceso de planificación presupuestaria sigue el siguiente calendario cada año:
+
+OCTUBRE (semanas 1-2): El Director de Finanzas envía a todos los líderes de área las guías presupuestarias para el año siguiente. Las guías incluyen: supuestos macroeconómicos, lineamientos estratégicos del negocio, restricciones o metas de costo, plantilla estándar para la presentación del presupuesto.
+
+OCTUBRE-NOVIEMBRE (semanas 3-6): Cada área trabaja en su propuesta de presupuesto para el año siguiente. Se consideran los siguientes rubros: salarios y beneficios del equipo (en coordinación con RRHH), gastos de operación recurrentes (servicios, software, licencias), inversiones de capital necesarias (equipos, infraestructura), gastos de marketing y ventas, gastos de viaje y representación proyectados.
+
+NOVIEMBRE (semana 7): Presentación de propuestas al Comité de Finanzas. Cada Director de área presenta su propuesta en una sesión de 30-60 minutos. Se discuten los supuestos, las prioridades y las posibles reducciones si el total supera el objetivo consolidado.
+
+DICIEMBRE (semanas 1-2): El Director de Finanzas consolida todos los presupuestos y los presenta al CEO y al Directorio para aprobación final. Se pueden solicitar ajustes antes de la aprobación definitiva.
+
+DICIEMBRE (semana 3): El Directorio aprueba el presupuesto consolidado para el año siguiente.
+
+ENERO (primera semana del año): El Director de Finanzas comunica a los líderes de área su presupuesto aprobado para el año, desglosado por categoría y trimestre.
+
+1.2 Compromisos del Proceso Presupuestario
+Los líderes de área se comprometen a: presentar presupuestos realistas y fundamentados, gestionar sus gastos dentro del presupuesto aprobado, notificar a finanzas con anticipación si proyectan desviaciones relevantes, y participar activamente en las revisiones presupuestarias trimestrales.
+
+===============================================================================
+2. TIPOS DE PRESUPUESTO
+===============================================================================
+
+2.1 Presupuesto de Operaciones (OPEX)
+El presupuesto de operaciones cubre los gastos recurrentes necesarios para el funcionamiento del negocio. Incluye:
+- Salarios y beneficios del equipo (generalmente el ítem más grande)
+- Servicios profesionales externos recurrentes (consultoría, contabilidad, legal)
+- Software y licencias de tecnología
+- Gastos de oficina y suministros
+- Marketing y publicidad operacional
+- Viajes y representación
+- Capacitación y desarrollo del equipo
+- Servicios públicos y arrendamiento de oficinas
+
+El OPEX se gestiona mensualmente y se revisa trimestralmente contra el presupuesto aprobado.
+
+2.2 Presupuesto de Capital (CAPEX)
+El presupuesto de capital cubre inversiones en activos de largo plazo que generan valor para la empresa durante más de un año. Incluye:
+- Equipos tecnológicos (servidores, computadores, hardware de red)
+- Infraestructura física (remodelaciones, instalaciones, equipamiento de oficina)
+- Desarrollos de software de largo plazo que se activan como activo intangible
+- Vehículos corporativos
+- Adquisiciones o inversiones estratégicas
+
+El CAPEX tiene un proceso de aprobación más riguroso y requiere análisis de retorno de inversión (ROI) para proyectos superiores a $50,000 USD.
+
+2.3 Presupuesto de Proyectos
+Los proyectos específicos con fecha de inicio y fin definidos tienen su propio presupuesto independiente. Características:
+- El presupuesto del proyecto se aprueba por separado del presupuesto operacional del área
+- Tiene un código de proyecto específico al que se cargan todos los gastos
+- El líder del proyecto es responsable de la ejecución presupuestaria
+- Al finalizar el proyecto, se hace una comparación presupuesto vs. real para alimentar futuros proyectos
+- Los saldos no ejecutados al cierre del proyecto no se transfieren automáticamente al presupuesto operacional
+
+2.4 Fondo de Contingencia
+La empresa mantiene un fondo de contingencia corporativo equivalente al 5% del presupuesto operacional total. Este fondo es administrado por el Director de Finanzas y solo puede ser utilizado para gastos imprevistos de carácter urgente y no anticipable. El acceso al fondo de contingencia requiere aprobación del CEO.
+
+===============================================================================
+3. SOLICITUDES DE GASTO FUERA DE PRESUPUESTO
+===============================================================================
+
+3.1 Qué es un Gasto Fuera de Presupuesto
+Un gasto está "fuera de presupuesto" cuando:
+- No fue contemplado en el presupuesto aprobado para el área en ese año
+- Supera el monto aprobado en el presupuesto para esa categoría
+- Corresponde a una categoría de gasto completamente nueva para el área
+
+3.2 Escala de Aprobaciones
+El nivel de aprobación requerido depende del monto del gasto fuera de presupuesto:
+
+HASTA $500 USD:
+- Aprobación del supervisor directo del empleado
+- El empleado documenta el gasto y la justificación en el portal de finanzas
+- El supervisor aprueba directamente en el sistema
+
+ENTRE $500 Y $5,000 USD:
+- Aprobación del Director del área
+- El empleado o supervisor envía solicitud escrita al Director indicando: monto, descripción del gasto, justificación de negocio, urgencia, impacto de no realizar el gasto
+- El Director responde en un plazo máximo de 5 días hábiles
+
+ENTRE $5,000 Y $20,000 USD:
+- Aprobación conjunta del VP o C-Level del área Y del Director de Finanzas
+- Se requiere una nota ejecutiva de máximo una página que incluya: descripción del gasto, justificación estratégica, análisis de alternativas, impacto presupuestario
+- El plazo de respuesta es de 10 días hábiles
+
+MÁS DE $20,000 USD:
+- Aprobación del CEO y del Directorio (para montos superiores a $100,000 USD)
+- Se requiere presentación formal en el Comité de Dirección con análisis detallado
+- El plazo depende de la disponibilidad del Comité (normalmente 2-4 semanas)
+
+3.3 Urgencias
+En casos de urgencia real donde el gasto no puede esperar el proceso normal de aprobación (ej: falla crítica de un sistema que requiere reparación inmediata), el empleado puede proceder con el gasto y documentar la urgencia. La aprobación retroactiva debe gestionarse dentro de las 24 horas siguientes, siguiendo la escala según el monto.
+
+===============================================================================
+4. SEGUIMIENTO PRESUPUESTARIO
+===============================================================================
+
+4.1 Reportes Mensuales de Ejecución
+Los líderes de área reciben un reporte mensual de ejecución presupuestaria los primeros 10 días hábiles de cada mes. El reporte muestra:
+- Presupuesto anual aprobado por categoría
+- Ejecutado en el mes anterior
+- Ejecutado acumulado del año
+- Saldo presupuestario disponible
+- Proyección de ejecución para el año completo
+- Variación vs. presupuesto (en monto y porcentaje)
+
+4.2 Alerta de Desviación
+Los líderes que proyecten superar el presupuesto del área en más del 10% deben notificar proactivamente a finanzas@empresa.com antes de que ocurra la desviación. Esta notificación temprana permite: buscar compensaciones en otras categorías, solicitar un ajuste presupuestario formal, o definir una estrategia de reducción de gastos.
+
+4.3 Revisiones Trimestrales
+Adicionalmente a los reportes mensuales, se realizan revisiones presupuestarias trimestrales con cada Director de área. En estas sesiones se analiza: la ejecución del trimestre anterior, la proyección para el resto del año, los riesgos presupuestarios identificados, y las oportunidades de ahorro.
+
+4.4 Dashboard de Finanzas
+Los líderes de área con acceso al dashboard ejecutivo de finanzas (https://finanzas.empresa.com/dashboard) pueden consultar en tiempo real el estado de ejecución de su presupuesto. El acceso al dashboard se solicita a finanzas@empresa.com.
+
+===============================================================================
+5. TRANSFERENCIAS PRESUPUESTARIAS
+===============================================================================
+
+5.1 Cuándo se Usa una Transferencia Presupuestaria
+Si un área tiene superávit en una categoría presupuestaria y déficit en otra (o necesita gastar más en una categoría que la originalmente presupuestada), puede solicitar una transferencia presupuestaria interna.
+
+5.2 Tipos de Transferencias
+TRANSFERENCIA INTRA-ÁREA: Reasignación de fondos entre categorías dentro del mismo presupuesto de un área. Ejemplo: pasar fondos de "viajes" a "servicios profesionales" porque se redujeron los viajes pero aumentó la contratación de consultores.
+
+TRANSFERENCIA INTER-ÁREA: Reasignación de fondos desde el presupuesto de un área a otro. Ejemplo: un proyecto liderado por tecnología que recibe apoyo de marketing puede tener una transferencia del presupuesto de marketing al de tecnología.
+
+5.3 Proceso de Solicitud
+a) El líder del área solicitante envía un correo a finanzas@empresa.com con copia al Director del área
+b) El correo debe incluir: área de origen (con superávit), categoría de origen, monto a transferir, área de destino, categoría de destino, justificación del motivo
+c) Para transferencias intra-área hasta $10,000 USD: aprobación del Director de Finanzas
+d) Para transferencias inter-área o montos mayores: aprobación del Director de Finanzas y del Director del área cedente
+e) Finanzas procesa la transferencia en el sistema en 2-3 días hábiles tras recibir todas las aprobaciones
+
+5.4 Límites de Transferencias
+Las transferencias no pueden exceder el 20% del presupuesto anual de ninguna categoría individual sin aprobación especial del CEO. Esto evita que una categoría se vacíe completamente por reasignaciones sucesivas.
+
+===============================================================================
+6. PROCESO FORMAL DE COMPRAS (PROCUREMENT)
+===============================================================================
+
+6.1 Principios del Proceso de Compras
+El proceso de compras de la empresa está diseñado para garantizar: obtener el mejor valor por el dinero invertido, transparencia y libre competencia entre proveedores, trazabilidad y documentación de las decisiones de compra, y cumplimiento de las políticas corporativas y la legislación aplicable.
+
+6.2 Umbrales y Procesos Requeridos
+
+COMPRAS HASTA $500 USD:
+- El empleado puede adquirir directamente con aprobación del supervisor
+- Se requiere un comprobante de la compra y la justificación de negocio
+- No se necesita proceso formal de cotización
+
+COMPRAS ENTRE $500 Y $1,000 USD:
+- Aprobación del supervisor y registro en el portal de compras
+- Se recomienda (pero no es obligatorio) obtener al menos 2 opciones de precio
+
+COMPRAS ENTRE $1,000 Y $10,000 USD:
+- Se requieren mínimo 3 cotizaciones comparables de proveedores distintos
+- Las cotizaciones deben ser por escrito (correo electrónico es válido)
+- La selección del proveedor debe justificarse documentando los criterios de decisión
+- Requiere aprobación del Director del área
+
+COMPRAS ENTRE $10,000 Y $50,000 USD:
+- Proceso RFP (Request for Proposal - Solicitud de Propuesta) coordinado por el área de compras
+- Participan al menos 3 proveedores calificados
+- Se forma un comité de evaluación con representantes del área solicitante y de compras
+- Se documenta la evaluación y la decisión en un acta formal
+- Requiere aprobación del Director del área y del Director de Finanzas
+
+COMPRAS SUPERIORES A $50,000 USD:
+- Proceso RFP formal con publicación interna y evaluación documentada
+- Revisión legal del contrato antes de la firma
+- Aprobación del VP o C-Level correspondiente, Director de Finanzas y Director Legal
+
+6.3 Criterios de Evaluación de Proveedores
+La selección del proveedor no se basa exclusivamente en el precio. Los criterios ponderados son:
+- Precio (30-40% del peso según la categoría de compra)
+- Calidad del producto o servicio (25-35%)
+- Plazo de entrega y cumplimiento (15-20%)
+- Historial y experiencia del proveedor (10-15%)
+- Condiciones contractuales y garantías (5-10%)
+- Sustentabilidad y cumplimiento ético (5%)
+
+6.4 Proveedores Preferidos
+La empresa mantiene una lista de proveedores preferidos para categorías de compra recurrentes (tecnología, servicios de consultoría, viajes, suministros de oficina). Para estas categorías, se pueden usar directamente los proveedores de la lista sin proceso de cotización para montos dentro de los contratos marco vigentes.
+
+===============================================================================
+7. CONTRATOS Y ÓRDENES DE COMPRA
+===============================================================================
+
+7.1 Cuándo se Requiere Contrato u Orden de Compra
+Todo gasto superior a $500 USD con un proveedor debe estar respaldado por uno de los siguientes documentos:
+
+ORDEN DE COMPRA (OC): Para compras de bienes o servicios puntuales y bien definidos. La OC especifica: proveedor, descripción del bien o servicio, cantidad, precio unitario, precio total, fecha de entrega esperada, condiciones de pago.
+
+CONTRATO DE SERVICIOS: Para servicios recurrentes o de mayor duración. El contrato define: alcance del servicio, entregables, plazos, condiciones de pago, confidencialidad, resolución de disputas, y condiciones de término anticipado.
+
+7.2 Generación de Órdenes de Compra
+Las OC se generan en el sistema de compras https://compras.empresa.com. El proceso es:
+a) El responsable del área ingresa los datos de la compra en el sistema
+b) El sistema verifica que exista presupuesto disponible en la categoría correspondiente
+c) La OC pasa por el flujo de aprobación según el monto
+d) Una vez aprobada, la OC se envía al proveedor y queda registrada en el sistema
+
+7.3 Revisión y Firma de Contratos
+Los contratos son revisados y firmados según el monto y la complejidad:
+- Contratos hasta $10,000 USD: firma del Director del área
+- Contratos entre $10,000 y $100,000 USD: firma del Director del área y revisión del Director Legal
+- Contratos superiores a $100,000 USD: firma del VP del área y del Director Legal; para contratos superiores a $500,000 USD se requiere firma del CEO
+
+===============================================================================
+8. CIERRE CONTABLE MENSUAL
+===============================================================================
+
+8.1 Calendario del Cierre
+El cierre contable mensual se realiza los primeros 5 días hábiles del mes siguiente. El proceso es:
+- DÍA 1-2 HÁBILES: Sin procesamiento de pagos. El equipo de contabilidad concilia todas las transacciones del mes anterior. Los líderes de área reciben los reportes preliminares de ejecución presupuestaria.
+- DÍA 3: Plazo límite para que los líderes de área reporten ajustes o reclasificaciones al Director de Finanzas.
+- DÍA 4: Procesamiento de ajustes contables aprobados.
+- DÍA 5: Cierre definitivo del mes. Los estados financieros preliminares quedan disponibles para la Dirección.
+
+8.2 Responsabilidades de los Líderes de Área en el Cierre
+Durante los primeros 3 días hábiles del mes, los líderes de área deben:
+- Revisar el reporte de ejecución de su área
+- Identificar y reportar gastos mal clasificados (ej: un gasto de tecnología que fue cargado al presupuesto de marketing)
+- Confirmar que todos los servicios del mes anterior ya fueron facturados por los proveedores (si hay servicios prestados pero no facturados, se debe provisionar el gasto)
+- Autorizar cualquier ajuste o reclasificación dentro de su presupuesto
+
+8.3 Ajustes y Reclasificaciones
+Los ajustes contables del mes anterior solo pueden solicitarse hasta el día 3 del mes siguiente. Después de esa fecha, el mes queda cerrado y cualquier corrección se registra en el mes actual como un ajuste del período. Esto puede afectar los indicadores de ejecución presupuestaria, por lo que es importante que los líderes respeten el plazo del día 3.
+
+8.4 Cierre Anual
+El cierre contable anual es más extenso que el mensual:
+- Se realiza durante enero del año siguiente
+- Incluye conciliación de todas las cuentas, valuación de inventarios, reconocimiento de ingresos diferidos, y provisiones anuales
+- El Director de Finanzas coordina el proceso con los auditores externos
+- Los líderes de área deben estar disponibles para responder consultas de los auditores durante este período
+
+===============================================================================
+CONTACTO Y RECURSOS DE PLANIFICACIÓN FINANCIERA
+===============================================================================
+- Presupuestos y planificación: finanzas@empresa.com
+- Compras y procurement: compras@empresa.com
+- Portal de compras: https://compras.empresa.com
+- Dashboard financiero: https://finanzas.empresa.com/dashboard
+- Teléfono: ext. 2220 (lunes a viernes, 9:00 - 17:00)

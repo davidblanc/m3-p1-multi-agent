@@ -1,0 +1,228 @@
+PROCESO DE FACTURACIÓN Y GESTIÓN DE PROVEEDORES
+Versión 2.8 | Vigente desde: enero 2024 | Área responsable: Contabilidad y Cuentas por Pagar
+
+===============================================================================
+INTRODUCCIÓN
+===============================================================================
+Este documento describe los procedimientos para la gestión de facturas de proveedores, el proceso de aprobación y pago, la facturación a clientes y los controles de conciliación bancaria. Aplica a todas las áreas de la empresa que contraten servicios o productos externos, y al equipo comercial encargado de facturar a clientes.
+
+===============================================================================
+1. REGISTRO Y HOMOLOGACIÓN DE PROVEEDORES
+===============================================================================
+
+1.1 Requisito de Registro Previo
+Para que un proveedor pueda ser pagado por la empresa, debe estar registrado y activo en el sistema de proveedores homologados. Ningún pago puede realizarse a un proveedor no registrado. El área solicitante es responsable de iniciar el proceso de registro del proveedor antes de contratar el servicio.
+
+1.2 Documentación Requerida para el Registro
+El proveedor debe entregar la siguiente documentación al momento del registro:
+- RUT o identificación tributaria de la empresa proveedora
+- Razón social oficial y nombre de fantasía si aplica
+- Dirección legal y de correspondencia
+- Datos bancarios completos: banco, tipo de cuenta, número de cuenta, nombre del titular
+- Documentación legal vigente: certificado de vigencia de la sociedad (máximo 6 meses de antigüedad)
+- Cédula de identidad del representante legal
+- Contrato firmado o carta de intención comercial
+- Certificado de cumplimiento tributario emitido por el SII o equivalente local
+- Para servicios profesionales: certificado de afiliación a AFP y sistema de salud del profesional o empleados que prestarán el servicio
+
+1.3 Proceso de Registro
+a) El área solicitante completa el formulario de alta de proveedor en https://compras.empresa.com/nuevo-proveedor
+b) Adjunta toda la documentación requerida
+c) El área de compras revisa la documentación en un plazo de 5 días hábiles
+d) Si la documentación está completa, el proveedor queda registrado y habilitado para recibir pagos
+e) Si hay documentos faltantes, se notifica al área solicitante y al proveedor para completarlos
+f) El proveedor recibe un correo de confirmación con su código de proveedor una vez habilitado
+
+1.4 Actualización de Datos de Proveedores
+Los proveedores deben notificar cualquier cambio en sus datos bancarios o legales a cuentaspagar@empresa.com. Los cambios en datos bancarios requieren verificación adicional por parte de finanzas para prevenir fraudes. Finanzas puede llamar directamente al contacto conocido del proveedor para confirmar el cambio antes de actualizarlo en el sistema.
+
+===============================================================================
+2. RECEPCIÓN Y REGISTRO DE FACTURAS
+===============================================================================
+
+2.1 Canales de Recepción
+Los proveedores deben enviar sus facturas a través de uno de los siguientes canales oficiales:
+- Portal de proveedores: https://proveedores.empresa.com (canal preferido)
+- Correo electrónico: facturas@empresa.com
+- Para facturas electrónicas integradas: XML o JSON según el estándar local vigente
+
+No se aceptan facturas enviadas a correos personales de empleados ni entregadas físicamente sin registro previo en el portal.
+
+2.2 Requisitos de la Factura
+La factura debe incluir obligatoriamente:
+- Número de factura (correlativo y único del proveedor)
+- Fecha de emisión
+- Datos del proveedor: RUT/RUC, razón social, dirección
+- Datos de la empresa: RUT/RUC y razón social del receptor
+- Número de orden de compra (OC) cuando aplique; las facturas sin OC deben incluir una justificación
+- Descripción detallada del servicio o producto facturado (no se aceptan descripciones genéricas como "servicios prestados")
+- Período del servicio si es facturación por tiempo (ej: "Servicios de consultoría enero 2024")
+- Monto neto del servicio
+- Impuestos aplicables (IVA, retenciones, otros según legislación vigente)
+- Total de la factura
+- Datos bancarios del proveedor para el pago (banco, número de cuenta)
+- Fecha de vencimiento del plazo de pago
+- Cualquier referencia contractual (número de contrato, número de proyecto)
+
+2.3 Facturas con Errores
+Si finanzas detecta errores en una factura, notifica al proveedor dentro de 2 días hábiles de recibida. El proveedor debe anular la factura y emitir una nueva corregida. La fecha de inicio del plazo de pago es la fecha de la nueva factura correcta.
+
+===============================================================================
+3. PROCESO DE APROBACIÓN DE FACTURAS
+===============================================================================
+
+3.1 Flujo de Aprobación
+Las facturas siguen el siguiente flujo de aprobación:
+
+PASO 1 - Recepción: El equipo de cuentas por pagar registra la factura en el sistema ERP al momento de recibirla. Se verifica que los datos básicos sean correctos y que el proveedor esté habilitado.
+
+PASO 2 - Validación técnica: Finanzas verifica que la factura sea válida ante el SII o equivalente local (para facturas electrónicas, esto es automático). Se verifica que el número de OC coincida si aplica.
+
+PASO 3 - Envío para aprobación: La factura se envía por el sistema al responsable del área que contrató el servicio. El sistema notifica por correo electrónico al aprobador.
+
+PASO 4 - Aprobación del área: El responsable del área tiene 5 días hábiles para aprobar o rechazar la factura en el sistema. Puede aprobar, rechazar con comentario o solicitar información adicional al proveedor.
+
+PASO 5 - Programación de pago: Una vez aprobada, la factura entra automáticamente al ciclo de pago correspondiente a su fecha de vencimiento.
+
+3.2 Escalamiento por Falta de Respuesta
+Si el aprobador del área no responde en 5 días hábiles, finanzas envía un recordatorio. Si no hay respuesta en 2 días hábiles adicionales, finanzas escala al supervisor del aprobador. La empresa no paga facturas vencidas por incumplimiento del flujo interno; sin embargo, puede generar intereses o deteriorar la relación con el proveedor, por lo que el escalamiento es necesario.
+
+3.3 Facturas de Montos Altos
+Las facturas superiores a $50,000 USD requieren aprobación doble: del Director del área y del Director de Finanzas. Las facturas superiores a $200,000 USD requieren además la aprobación del CFO.
+
+===============================================================================
+4. PLAZOS Y CICLOS DE PAGO
+===============================================================================
+
+4.1 Plazos Estándar de Pago
+Los plazos de pago se establecen en el contrato con cada proveedor. Los plazos estándar son:
+
+PROVEEDORES ESTRATÉGICOS (con contrato vigente de más de 12 meses y alto volumen): 15 días desde la fecha de factura
+PROVEEDORES HABITUALES (con contrato y relación establecida): 30 días desde la fecha de factura
+PROVEEDORES NUEVOS (primeros 3 meses de la relación comercial): 45-60 días desde la fecha de factura
+SERVICIOS PROFESIONALES INDEPENDIENTES: 30 días desde la fecha de factura
+PAGOS URGENTES (previamente aprobados por el Director de Finanzas): 5-10 días hábiles desde la aprobación de la factura
+
+4.2 Ciclos de Pago Semanales
+Los pagos se procesan dos veces por semana:
+- Martes: facturas con vencimiento hasta el domingo anterior
+- Jueves: facturas con vencimiento entre el lunes y el miércoles
+
+Una factura aprobada antes del lunes al mediodía queda incluida en el ciclo del martes. Las facturas aprobadas después del lunes al mediodía entran en el ciclo del jueves de esa semana.
+
+4.3 Pagos Urgentes
+Los pagos urgentes fuera del ciclo normal son excepcionales y requieren:
+- Solicitud formal del Director del área al Director de Finanzas
+- Justificación del impacto de no pagar en el ciclo normal
+- Aprobación escrita del Director de Finanzas
+
+4.4 Confirmación de Pago
+Finanzas envía una confirmación de pago al proveedor por correo y el comprobante de transferencia queda disponible en el portal de proveedores dentro de las 24 horas del procesamiento.
+
+===============================================================================
+5. FACTURAS ELECTRÓNICAS Y NORMATIVA
+===============================================================================
+
+5.1 Obligatoriedad de Factura Electrónica
+La empresa recibe y emite facturas electrónicas según la legislación local vigente. Los proveedores deben emitir facturas electrónicas válidas ante el SII (Servicio de Impuestos Internos) o su equivalente local, dependiendo del país donde opera el proveedor.
+
+5.2 Facturas Físicas o Manuales
+Las facturas físicas solo se aceptan de:
+- Proveedores que operan en regiones geográficas sin cobertura o conectividad para el sistema electrónico
+- Proveedores extranjeros de países sin sistema de facturación electrónica equivalente
+- Situaciones de contingencia técnica documentadas por el SII o equivalente
+
+En todos estos casos, el proveedor debe obtener autorización previa de finanzas@empresa.com antes de emitir la factura física.
+
+5.3 Integración Automática
+Para proveedores con alto volumen de transacciones (más de 10 facturas mensuales), la empresa ofrece integración API para el envío automático de facturas electrónicas. Consultar con tecnologia@empresa.com para el proceso de integración.
+
+===============================================================================
+6. NOTAS DE CRÉDITO Y AJUSTES
+===============================================================================
+
+6.1 Cuándo se Emite una Nota de Crédito
+Se requiere nota de crédito en los siguientes casos:
+- Error en el monto facturado (mayor o menor al acordado)
+- Error en la descripción del servicio o producto
+- Devolución parcial o total de productos comprados
+- Descuento acordado posterior a la emisión de la factura original
+- Cancelación parcial de un servicio ya facturado
+
+6.2 Proceso para Ajustes
+a) El proveedor emite la nota de crédito correspondiente a la factura original
+b) Si queda saldo pendiente, el proveedor emite una nueva factura corregida
+c) Ambos documentos se envían a través del portal de proveedores
+d) La nota de crédito se registra en el sistema y reduce el saldo adeudado al proveedor
+e) Las notas de crédito se aplican al siguiente ciclo de pago del proveedor
+
+6.3 Ajustes por Servicios No Prestados
+Si un proveedor factura por servicios no prestados o productos no entregados, el área responsable debe notificar a cuentaspagar@empresa.com inmediatamente. La factura queda en estado "Disputado" hasta que se resuelva la discrepancia. Finanzas no paga facturas en estado disputado.
+
+===============================================================================
+7. FACTURACIÓN A CLIENTES
+===============================================================================
+
+7.1 Responsabilidades
+La facturación a clientes es responsabilidad compartida entre el área comercial y finanzas:
+- El área comercial gestiona los contratos, define los hitos de facturación y aprueba las facturas antes de emitirlas
+- El equipo de facturación de finanzas emite las facturas según las instrucciones del área comercial
+- El área de cobranza hace seguimiento de los pagos pendientes
+
+7.2 Criterios y Hitos de Facturación
+Los criterios de facturación están definidos en cada contrato de cliente y pueden ser:
+- Por hito completado (entrega de un módulo, finalización de una fase)
+- Por período (mensual, trimestral, según el contrato)
+- Por consumo (cantidad de unidades, horas de servicio, etc.)
+- Por anticipado al inicio del período (prepago)
+
+7.3 Emisión de Facturas a Clientes
+El área comercial debe enviar la solicitud de emisión de factura a facturacion@empresa.com con la siguiente información:
+- Nombre y RUT/RUC del cliente
+- Monto neto a facturar
+- Descripción del concepto
+- Referencia al contrato o pedido
+- Fecha en que debe emitirse la factura
+- Datos de contacto del cliente para el envío
+
+7.4 Plazos de Pago de Clientes
+Los plazos de pago estándar para clientes son 30 días desde la fecha de factura. Clientes específicos pueden tener condiciones diferentes según el contrato.
+
+7.5 Gestión de Morosidad
+Para clientes con retraso en el pago:
+- Hasta 15 días de atraso: recordatorio automático por correo
+- Entre 15 y 30 días de atraso: contacto del ejecutivo comercial
+- Entre 30 y 60 días de atraso: escalamiento al gerente comercial y notificación formal
+- Más de 60 días de atraso: el área comercial debe notificar a finanzas para aplicar condiciones especiales o considerar la suspensión del servicio
+
+Los clientes con más de 60 días de atraso reiterado pueden ser incluidos en la lista de clientes de alto riesgo, lo que afecta las condiciones de crédito futuras.
+
+===============================================================================
+8. CONCILIACIÓN BANCARIA Y CONTROLES
+===============================================================================
+
+8.1 Proceso de Conciliación Bancaria
+El equipo de contabilidad realiza conciliación bancaria diaria de todas las cuentas corporativas. La conciliación verifica que cada transacción bancaria esté correctamente registrada en el sistema contable y que todos los pagos realizados correspondan a facturas aprobadas en el sistema.
+
+8.2 Reporte de Irregularidades
+Cualquier cargo no identificado en los estados de cuenta debe ser reportado al banco dentro de las 72 horas del corte diario. El Director de Finanzas debe ser notificado inmediatamente de cualquier irregularidad.
+
+8.3 Controles Anti-Fraude
+Para prevenir el fraude en pagos a proveedores, la empresa aplica los siguientes controles:
+- Verificación de datos bancarios de nuevos proveedores con llamada telefónica de confirmación
+- Doble aprobación para pagos superiores a $50,000 USD
+- Alerta automática para cambios en datos bancarios de proveedores activos
+- Revisión semanal de pagos procesados vs. facturas aprobadas
+- Los empleados que identifican cargos inusuales en las cuentas corporativas deben reportarlo inmediatamente al Director de Finanzas
+
+8.4 Archivo de Documentación
+Toda la documentación de facturas y pagos se archiva en el sistema ERP por un mínimo de 7 años, según los requisitos legales tributarios. Los documentos físicos se digitalizan y el original se archiva en el área de contabilidad.
+
+===============================================================================
+CONTACTO CUENTAS POR PAGAR
+===============================================================================
+- Portal de proveedores: https://proveedores.empresa.com
+- Facturas: facturas@empresa.com
+- Cuentas por pagar: cuentaspagar@empresa.com
+- Finanzas general: finanzas@empresa.com
+- Teléfono: ext. 2210 (lunes a viernes, 9:00 - 17:00)

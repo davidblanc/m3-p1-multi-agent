@@ -1,0 +1,25 @@
+POLÍTICA DE USO DE SOFTWARE Y LICENCIAS
+
+1. SOFTWARE AUTORIZADO
+Todo el software instalado en equipos corporativos debe ser autorizado por IT. El catálogo de software autorizado está disponible en el portal de IT bajo "Software - Catálogo". La instalación de software no autorizado es una violación de la política de seguridad y puede resultar en medidas disciplinarias.
+
+2. PROCESO DE SOLICITUD DE SOFTWARE
+Para solicitar software no listado en el catálogo: abre un ticket en https://soporte.empresa.com, categoría "Software - Nueva solicitud". Indica: nombre del software, versión, justificación de necesidad, costo estimado de licencia. IT evalúa: compatibilidad con sistemas corporativos, implicaciones de seguridad, costo. El proceso toma 5-10 días hábiles. Software con costo requiere aprobación adicional del área de finanzas.
+
+3. SOFTWARE DE PRODUCTIVIDAD ESTÁNDAR
+Todos los empleados tienen acceso a: Microsoft 365 (Word, Excel, PowerPoint, Teams, Outlook), Slack (comunicación interna), Zoom (videollamadas externas), Google Chrome y Firefox (navegadores aprobados), 1Password o LastPass (gestión de contraseñas), Jira y Confluence (gestión de proyectos y documentación).
+
+4. SOFTWARE DE DESARROLLO
+Los desarrolladores tienen acceso a: IDEs aprobados (VS Code, JetBrains, Xcode), Git y clientes de Git (GitHub Desktop, SourceTree), Docker Desktop, Postman e Insomnia, herramientas de terminal (iTerm2, Warp). Las licencias de JetBrains son compartidas; si necesitas uso exclusivo, solicita una licencia individual.
+
+5. SOFTWARE DE DISEÑO
+Los diseñadores tienen acceso a: Figma (licencia completa), Adobe Creative Cloud (según rol), Sketch (Mac), InVision. Las licencias de Adobe CC son nominales; solicita la tuya a IT antes de instalarlo.
+
+6. ACTUALIZACIONES DE SOFTWARE
+Los equipos corporativos tienen habilitadas las actualizaciones automáticas del sistema operativo y software crítico de seguridad. El software de productividad se actualiza según el ciclo establecido por IT. Los empleados no deben posponer las actualizaciones de seguridad por más de 48 horas.
+
+7. SOFTWARE DE SEGURIDAD OBLIGATORIO
+Los siguientes son obligatorios y no pueden ser desinstalados: antivirus y EDR (CrowdStrike o similar), agente de MDM (gestión de dispositivos móviles), cliente VPN corporativo, agente de cifrado de disco (FileVault en Mac, BitLocker en Windows). La desinstalación de estos representa una violación grave de la política de seguridad.
+
+8. LICENCIAS Y CUMPLIMIENTO
+La empresa cumple estrictamente con los términos de licencia de todo el software utilizado. Los empleados no deben: instalar versiones crackeadas o sin licencia, compartir licencias nominales con terceros, usar software de la empresa para proyectos personales. El área de IT realiza auditorías de software trimestrales.

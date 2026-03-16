@@ -1,0 +1,25 @@
+PROCESO DE INCORPORACIÓN DE NUEVOS EMPLEADOS - ONBOARDING
+
+1. ANTES DEL PRIMER DÍA
+El equipo de RR.HH. enviará al nuevo empleado, con 5 días hábiles de anticipación, un correo de bienvenida que incluye: lista de documentos a traer el primer día, instrucciones para acceder al portal del empleado, información sobre el estacionamiento y acceso al edificio, horario del primer día y nombre del buddy asignado. El departamento de IT preparará el equipo de trabajo (laptop, periféricos, accesos a sistemas) antes de la llegada del empleado.
+
+2. PRIMER DÍA
+El nuevo empleado debe presentarse a las 9:00 AM en la recepción principal. Será recibido por su buddy (empleado veterano designado como acompañante durante las primeras semanas). Actividades del primer día: firma de contrato y documentos legales en RR.HH. (9:00-10:30), tour del edificio y presentación al equipo (10:30-11:30), configuración del equipo con soporte de IT (11:30-13:00), almuerzo de bienvenida con el equipo directo (13:00-14:30), introducción a herramientas y sistemas (14:30-17:00).
+
+3. PRIMERA SEMANA
+Durante la primera semana el empleado completa los módulos de inducción obligatorios en la plataforma de e-learning: Cultura y valores de la empresa (2 horas), Políticas de seguridad de la información (3 horas), Código de ética y conducta (1.5 horas), Procedimientos de seguridad y emergencias (1 hora), Beneficios y políticas de RR.HH. (2 horas). El buddy acompaña al nuevo empleado en reuniones del equipo y responde dudas operativas.
+
+4. PRIMER MES
+El supervisor directo debe agendar reuniones semanales de seguimiento con el nuevo empleado. Al final del primer mes, se realiza una reunión formal de retroalimentación para evaluar la adaptación, identificar necesidades de capacitación adicional y establecer metas para el período de prueba.
+
+5. PERÍODO DE PRUEBA (6 MESES)
+El período de prueba es de 6 meses. Al finalizar el tercer mes, el supervisor emite una evaluación intermedia. Al finalizar el sexto mes, se realiza la evaluación final del período de prueba. Una evaluación satisfactoria resulta en la confirmación definitiva del empleado. Una evaluación insatisfactoria puede resultar en extensión del período de prueba por hasta 3 meses adicionales o en la terminación del contrato.
+
+6. ACCESOS Y EQUIPOS
+Durante el proceso de onboarding, IT gestiona: creación de cuenta de correo corporativo, acceso a las herramientas de colaboración (Slack, Notion, Jira), acceso a repositorios de código según rol, licencias de software necesarias para el cargo, acceso a VPN corporativa. El empleado recibe un manual de IT con instrucciones detalladas.
+
+7. DOCUMENTACIÓN REQUERIDA
+El nuevo empleado debe entregar antes del fin del primer día: cédula de identidad o pasaporte, RUT actualizado, certificado de estudios del último título obtenido, certificado de antecedentes laborales (si aplica), número de cuenta bancaria para depósito de salario, datos de contacto de emergencia.
+
+8. BUDDY PROGRAM
+El buddy es un empleado con mínimo 1 año de antigüedad, mismo departamento o área relacionada, seleccionado por su actitud positiva y disposición para ayudar. El buddy recibe capacitación específica sobre su rol y una compensación adicional de $50 USD por cada proceso de onboarding completado exitosamente.

@@ -1,0 +1,31 @@
+GUÍA DE TROUBLESHOOTING - PROBLEMAS TÉCNICOS COMUNES
+
+1. MI COMPUTADOR NO ENCIENDE
+Pasos a seguir: verifica que el cable de poder esté correctamente conectado; si es laptop, conecta el cargador y espera 5 minutos antes de intentar encender; presiona el botón de encendido por 10 segundos para forzar el apagado y luego enciende; si tiene batería extraíble, retírala, espera 30 segundos y vuelve a colocarla. Si el equipo sigue sin encender, abre ticket en soporte IT categoría "Hardware - Equipo no enciende". Tiempo de respuesta: 2 horas para envío de equipo de reemplazo.
+
+2. MI INTERNET ES LENTO O NO TENGO CONEXIÓN
+Pasos a seguir: reinicia el router o punto de acceso Wi-Fi (desenchúfalo, espera 30 segundos, vuelve a enchufar); conecta el cable de red directamente si es posible; verifica si otros dispositivos tienen internet para descartar problema del router; si estás en la oficina, notifica al equipo de IT que puede haber un problema de red; prueba en https://fast.com si tu velocidad es menor a 10 Mbps siendo la contratada mayor, reporta a IT; si trabajas de forma remota y el problema persiste, llama a tu proveedor de internet.
+
+3. NO PUEDO ACCEDER A UN SISTEMA INTERNO
+Pasos a seguir: verifica que estés conectado a la VPN corporativa; intenta acceder desde el navegador Google Chrome o Firefox; borra la caché del navegador (Ctrl+Shift+Delete); verifica que tu contraseña no esté expirada intentando acceder al portal corporativo principal; si el sistema muestra error de permisos, puede que tu perfil de acceso no tenga los permisos necesarios (solicita acceso a través del portal de IT categoría "Accesos").
+
+4. MI CORREO CORPORATIVO NO FUNCIONA
+Para Outlook: cierra y vuelve a abrir Outlook; verifica conexión a internet; si el problema persiste, abre Outlook en modo seguro (Outlook /safe desde el menú Ejecutar); comprueba si el problema es solo con ciertos remitentes (puede ser spam filtrado). Para acceso web: accede a https://mail.empresa.com directamente desde el navegador. Si no puedes acceder, abre ticket en soporte IT.
+
+5. MI EQUIPO ESTÁ MUY LENTO
+Pasos a seguir: reinicia el computador (no solo cierralo, reinicia completamente); cierra aplicaciones y pestañas de navegador innecesarias; verifica el uso de CPU y memoria en el Monitor de Actividad (Mac) o Administrador de Tareas (Windows); si algún proceso consume más del 80% sostenidamente, anota su nombre y repórtalo a IT; verifica el espacio en disco (debe tener al menos 10GB libres); si el problema es recurrente, solicita a IT una revisión del equipo.
+
+6. UNA APLICACIÓN SE CIERRA INESPERADAMENTE
+Pasos a seguir: cierra y vuelve a abrir la aplicación; reinicia el computador; verifica si hay actualizaciones pendientes de la aplicación; si el problema persiste, anota los mensajes de error exactos que aparecen y abre ticket en soporte IT. Para aplicaciones críticas (Slack, Jira, herramientas de desarrollo), IT tiene tiempo de respuesta prioritario de 1 hora.
+
+7. PROBLEMAS CON PERIFÉRICOS (MOUSE, TECLADO, MONITOR)
+Mouse o teclado sin respuesta: desconecta y vuelve a conectar el USB o receptor inalámbrico; si es inalámbrico, verifica las baterías; prueba conectarlo en otro puerto USB. Monitor sin imagen: verifica el cable de video; prueba con el monitor de la laptop directamente; verifica que el monitor esté encendido y en la entrada correcta. Si el periférico está defectuoso, solicita reemplazo a IT.
+
+8. PROBLEMAS DE AUDIO (MICRÓFONO Y ALTAVOCES)
+Sin sonido en el computador: verifica que el volumen no esté en silencio; ve a la configuración de sonido y verifica que el dispositivo de salida correcto esté seleccionado; desconecta y reconecta los audífonos; reinicia el servicio de audio desde el panel de control. Micrófono no funciona en videollamadas: verifica que la aplicación tenga permisos de micrófono en la configuración del sistema; cierra otras aplicaciones que puedan estar usando el micrófono; prueba el micrófono en la configuración de la aplicación de videollamada.
+
+9. PÉRDIDA DE DATOS O ARCHIVOS BORRADOS ACCIDENTALMENTE
+Para archivos en el servidor o SharePoint y OneDrive: accede a la opción "Restaurar versiones anteriores" del archivo o carpeta. Para archivos locales: en Windows, verifica la papelera de reciclaje; en Mac, verifica la papelera; si el archivo fue borrado hace más de 30 días de la nube, contacta IT inmediatamente para intentar recuperación desde los backups. Los backups del servidor se realizan diariamente y se retienen 30 días.
+
+10. CÓMO ABRIR UN TICKET DE SOPORTE
+Accede a https://soporte.empresa.com. Haz clic en "Nuevo Ticket". Selecciona la categoría que mejor describe tu problema. Completa la descripción con: qué problema tienes, desde cuándo ocurre, qué pasos has intentado, capturas de pantalla si aplica, impacto en tu trabajo. Los tickets son atendidos en orden de prioridad. Para urgencias que impidan completamente trabajar, indica "URGENTE" en el título.

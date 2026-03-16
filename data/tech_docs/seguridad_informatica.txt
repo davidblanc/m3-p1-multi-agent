@@ -1,0 +1,31 @@
+POLÍTICA DE SEGURIDAD INFORMÁTICA
+
+1. PRINCIPIOS GENERALES DE SEGURIDAD
+La seguridad informática es responsabilidad de todos los empleados. El objetivo es proteger la información confidencial de la empresa y sus clientes, garantizar la continuidad operacional ante incidentes, cumplir con regulaciones de privacidad y protección de datos (GDPR, Ley de Protección de Datos local), y minimizar el riesgo de pérdida, robo o exposición de información sensible. Cada empleado tiene la responsabilidad de proteger los activos de información a los que tiene acceso.
+
+2. CLASIFICACIÓN DE LA INFORMACIÓN
+La información de la empresa se clasifica en cuatro niveles. Información Pública: puede ser compartida libremente con externos (comunicados de prensa, información del sitio web). Información Interna: solo para uso dentro de la empresa, no debe compartirse con externos sin autorización (procedimientos internos, organigrama, planes de proyecto). Información Confidencial: acceso restringido a quienes la necesitan para su trabajo (datos de clientes, contratos, código fuente, información financiera no publicada). Información Secreta: acceso muy restringido, protección máxima (credenciales de sistemas críticos, claves de cifrado, información estratégica de M&A). Todo empleado debe identificar correctamente la clasificación de la información que maneja.
+
+3. MANEJO DE DISPOSITIVOS CORPORATIVOS
+Los equipos corporativos deben tener activado el cifrado de disco completo (FileVault en Mac, BitLocker en Windows). La pantalla debe bloquearse automáticamente después de 5 minutos de inactividad. Al alejarse del equipo en espacios compartidos, debe bloquearse manualmente (Windows+L en Windows, Ctrl+Command+Q en Mac). No se permite conectar dispositivos de almacenamiento externos (USB) en equipos corporativos sin aprobación de IT. Los equipos no deben dejarse desatendidos en espacios públicos ni en vehículos a la vista.
+
+4. GESTIÓN DE ACCESOS Y PRIVILEGIOS
+El acceso a sistemas y datos se otorga según el principio de mínimo privilegio: cada empleado recibe solo los accesos necesarios para cumplir sus funciones. Los accesos se solicitan a través del portal de IT y deben ser aprobados por el supervisor. Los accesos se revisan periódicamente y se revocan cuando ya no son necesarios (cambio de rol, salida de la empresa). No se deben compartir credenciales de acceso con nadie, incluyendo compañeros de trabajo. Si necesitas que alguien acceda a un sistema en tu nombre, escala con el supervisor para gestionar el acceso formal.
+
+5. NAVEGACIÓN SEGURA EN INTERNET
+Usa únicamente los navegadores aprobados (Chrome o Firefox) con las extensiones de seguridad instaladas por IT. Evita acceder a sitios de dudosa reputación desde equipos corporativos. No descargues archivos ejecutables (.exe, .dmg, .pkg) de internet sin aprobación de IT. Nunca ingreses credenciales corporativas en sitios que no sean los sistemas oficiales de la empresa. Si el navegador muestra una advertencia de certificado de seguridad, no continúes y reporta a IT.
+
+6. CORREO ELECTRÓNICO Y PHISHING
+El phishing (engaño por correo electrónico para robar credenciales) es uno de los principales vectores de ataque. Señales de alerta: remitente desconocido o con dominio inusual, urgencia excesiva o amenazas, links que no corresponden al dominio oficial, solicitudes de credenciales o información personal, archivos adjuntos inesperados. Si recibes un correo sospechoso: no hagas clic en ningún link ni abras archivos adjuntos, reenvíalo como archivo adjunto a seguridad@empresa.com, elimina el correo de tu bandeja de entrada. Si ya hiciste clic en un link sospechoso, notifica a IT inmediatamente.
+
+7. MANEJO DE DATOS PERSONALES
+La empresa procesa datos personales de empleados, clientes y proveedores. Todo empleado que maneja datos personales debe conocer sus obligaciones bajo la ley de protección de datos aplicable. Principios básicos: recopila solo los datos necesarios para el propósito específico, no compartas datos personales sin autorización, no envíes datos personales por canales no seguros (email sin cifrar, WhatsApp), informa al DPO (Data Protection Officer) ante cualquier brecha o incidente con datos personales. Las sanciones por incumplimiento pueden ser severas tanto para la empresa como para el empleado responsable.
+
+8. INCIDENTES DE SEGURIDAD
+Un incidente de seguridad es cualquier evento que comprometa o pueda comprometer la confidencialidad, integridad o disponibilidad de la información. Ejemplos: pérdida o robo de dispositivo corporativo, sospecha de acceso no autorizado a sistemas, recepción de phishing o malware, exposición accidental de información confidencial. Ante un incidente, actúa así: detén cualquier actividad que pueda agravar el incidente, notifica inmediatamente a IT y a tu supervisor, no intentes investigar o solucionar el incidente por tu cuenta, preserva evidencia (no borres correos, logs, etc.). El tiempo de respuesta es crítico en incidentes de seguridad.
+
+9. TRABAJO REMOTO Y SEGURIDAD
+Al trabajar desde casa o espacios públicos: usa siempre la VPN corporativa para acceder a sistemas internos, no trabajes con información confidencial en redes WiFi públicas no seguras, asegúrate de que nadie pueda ver tu pantalla (usa filtro de privacidad si es necesario), mantén tu router doméstico actualizado y protegido con contraseña fuerte, cierra todas las sesiones de trabajo al terminar el día.
+
+10. AUDITORÍA Y MONITOREO
+La empresa se reserva el derecho de monitorear el uso de sus sistemas, redes y dispositivos para garantizar el cumplimiento de esta política. El monitoreo puede incluir: análisis de tráfico de red, revisión de logs de acceso a sistemas, escaneos de seguridad de dispositivos corporativos. Este monitoreo se realiza para proteger los activos de la empresa y no con fines de vigilancia personal. Los empleados son informados de esta política al inicio de la relación laboral.

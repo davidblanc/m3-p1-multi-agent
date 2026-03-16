@@ -1,0 +1,25 @@
+GUÍA DE RESET DE CONTRASEÑA CORPORATIVA
+
+1. POLÍTICA DE CONTRASEÑAS
+Las contraseñas corporativas deben cumplir: mínimo 12 caracteres, al menos una mayúscula, al menos una minúscula, al menos un número, al menos un carácter especial (@#$%^&*). Las contraseñas expiran cada 90 días. No se puede reutilizar ninguna de las últimas 10 contraseñas. No está permitido usar información personal (nombre, fecha de nacimiento, RUT) en la contraseña.
+
+2. RESET DE CONTRASEÑA POR AUTOSERVICIO
+Si recuerdas tu contraseña actual y quieres cambiarla: accede al portal de cuenta en https://cuenta.empresa.com. Haz clic en tu nombre de usuario en la esquina superior derecha. Selecciona "Cambiar contraseña". Ingresa tu contraseña actual y la nueva contraseña dos veces. El cambio aplica inmediatamente en todos los sistemas.
+
+3. CONTRASEÑA OLVIDADA (AUTOSERVICIO)
+Si olvidaste tu contraseña pero tienes acceso a tu email alternativo o teléfono registrado: ve a https://cuenta.empresa.com/recuperar. Ingresa tu email corporativo. Recibirás un código de recuperación en tu email alternativo o por SMS. Ingresa el código (válido por 15 minutos). Crea una nueva contraseña. Si no tienes acceso al email alternativo o teléfono, debes contactar a IT.
+
+4. CUENTA BLOQUEADA
+La cuenta se bloquea automáticamente después de 5 intentos fallidos de inicio de sesión. Espera 30 minutos para el desbloqueo automático. Para desbloqueo inmediato: abre un ticket en https://soporte.empresa.com, categoría "Accesos - Cuenta bloqueada" o llama a la mesa de ayuda. IT desbloqueará tu cuenta previa verificación de identidad.
+
+5. VERIFICACIÓN DE IDENTIDAD PARA IT
+Cuando contactes a IT por un problema de contraseña, deben verificar tu identidad. Nunca proporciones tu contraseña actual o nueva a IT. IT solo te pedirá: número de empleado, fecha de nacimiento, nombre completo. Con esa información, IT restablece tu contraseña y tú la cambias inmediatamente en tu primer inicio de sesión.
+
+6. CONTRASEÑA EXPIRADA
+Cuando tu contraseña expira, al intentar iniciar sesión el sistema te redirige automáticamente al formulario de cambio de contraseña. Si tu contraseña expiró mientras estabas fuera y no tienes acceso a los sistemas para cambiarla, contacta a IT para que restablezcan tu acceso temporalmente.
+
+7. GESTIÓN DE CONTRASEÑAS
+Se recomienda el uso de un gestor de contraseñas para manejar las múltiples credenciales. La empresa tiene licencias de LastPass disponibles para todos los empleados. Solicita tu licencia en el portal de IT bajo "Software - Gestores de contraseñas". Está prohibido guardar contraseñas corporativas en navegadores web en equipos compartidos.
+
+8. PASSWORDS DE SERVICIOS Y SISTEMAS
+Para contraseñas de sistemas, servicios o cuentas de servicio (no personales), el proceso es diferente. Deben ser gestionadas por el equipo de seguridad, almacenadas en el gestor de secretos corporativo (HashiCorp Vault) y rotadas cada 30 días. Contacta al equipo de DevOps/Seguridad para estos casos.

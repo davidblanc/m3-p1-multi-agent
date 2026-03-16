@@ -1,0 +1,234 @@
+PROCESO DE REEMBOLSO DE GASTOS
+Versión 3.2 | Vigente desde: enero 2024 | Área responsable: Finanzas y Contabilidad
+
+===============================================================================
+INTRODUCCIÓN
+===============================================================================
+Este documento describe el proceso completo para la solicitud, aprobación y pago de reembolsos de gastos incurridos por empleados en el ejercicio de sus funciones laborales. Es responsabilidad de cada empleado conocer y aplicar correctamente estas disposiciones. El incumplimiento puede resultar en el rechazo del reembolso o en consecuencias disciplinarias según la gravedad del caso.
+
+===============================================================================
+1. GASTOS REEMBOLSABLES
+===============================================================================
+La empresa reembolsa los gastos necesarios para el desempeño de las funciones laborales, incluyendo las siguientes categorías principales:
+
+1.1 Viajes de Negocio
+- Pasajes aéreos (clase económica en vuelos nacionales; ver política de viajes para internacionales)
+- Hospedaje en hoteles aprobados (ver límites por ciudad en la sección de política de viajes)
+- Transporte terrestre: taxi, bus, metro, tren, alquiler de vehículo autorizado
+- Combustible cuando se usa vehículo propio (se reembolsa por kilómetro según tabla vigente)
+- Peajes y estacionamiento debidamente documentados
+
+1.2 Alimentación
+- Alimentación durante viajes de negocio: hasta $50 USD por día en ciudades nacionales
+- Desayunos de trabajo con clientes o equipo (con justificación): hasta $25 USD por persona
+- Almuerzos de negocio con clientes o socios: hasta $50 USD por persona (requiere aprobación previa)
+- Cenas de negocio con clientes o socios: hasta $100 USD por persona (requiere aprobación previa)
+- No se reembolsa la alimentación diaria en la ciudad de residencia del empleado salvo casos excepcionales
+
+1.3 Materiales y Equipos de Trabajo
+- Materiales de oficina necesarios para el trabajo no provistos por la empresa
+- Libros o publicaciones técnicas directamente relacionadas con el rol
+- Accesorios menores de computador (cables, adaptadores) hasta $50 USD sin aprobación previa
+- Equipos de mayor valor: ver escala de aprobaciones en la política de gastos
+
+1.4 Capacitación y Desarrollo Profesional
+- Inscripciones a cursos, talleres, seminarios o conferencias aprobados previamente
+- Material de estudio asociado a la capacitación aprobada
+- Certificaciones profesionales aprobadas por el supervisor y RRHH
+
+1.5 Gastos de Representación
+- Regalos corporativos aprobados para clientes (hasta $50 USD por ocasión)
+- Materiales de presentación o impresión para reuniones con clientes
+- Gastos de entretenimiento de clientes preaprobados
+
+===============================================================================
+2. PROCESO DE SOLICITUD DE REEMBOLSO
+===============================================================================
+
+2.1 Acceso al Portal
+Para solicitar un reembolso, el empleado debe:
+a) Acceder al portal de finanzas en https://finanzas.empresa.com con sus credenciales corporativas
+b) Seleccionar la opción "Nuevo reembolso" en el menú principal
+c) Elegir el tipo de gasto según la categoría correspondiente
+
+2.2 Datos del Formulario
+El empleado debe completar con exactitud los siguientes campos del formulario:
+- Fecha en que se realizó el gasto (no la fecha de solicitud del reembolso)
+- Descripción clara y específica del gasto (ej: "Vuelo Santiago-Buenos Aires para reunión con cliente XYZ el 15/03/2024")
+- Monto exacto en la moneda original del gasto
+- Equivalente en moneda local (el sistema convierte automáticamente usando tipo de cambio oficial)
+- Categoría del gasto según el catálogo del sistema
+- Centro de costo al cual cargar el gasto (consultar con supervisor si no se conoce)
+- Justificación de negocio: qué reunión, proyecto o actividad generó el gasto
+- Nombre de los participantes si es un gasto compartido (almuerzo, cena, transporte)
+- Número de proyecto si el gasto se asocia a un proyecto específico
+
+2.3 Adjuntar Documentación
+Una vez completado el formulario, el empleado debe adjuntar los comprobantes escaneados o fotografiados. Los requisitos de imagen son:
+- Formato: PDF, JPG o PNG
+- Resolución mínima: suficiente para leer todos los datos del documento
+- Máximo por archivo: 5 MB
+- Los comprobantes deben ser legibles en su totalidad
+
+2.4 Envío para Aprobación
+Al enviar el formulario, el sistema notifica automáticamente al supervisor directo del empleado. El empleado recibe una confirmación por correo con el número de solicitud para seguimiento.
+
+===============================================================================
+3. DOCUMENTACIÓN REQUERIDA
+===============================================================================
+
+3.1 Gastos Superiores a $30 USD
+Para gastos iguales o superiores a $30 USD es OBLIGATORIO presentar:
+- Factura o boleta original o electrónica válida, a nombre de la empresa o del empleado
+- La factura debe incluir: RUT del emisor, fecha, descripción del servicio o producto, monto neto, IVA, total
+- Comprobante de pago: voucher de tarjeta de crédito/débito, estado de cuenta bancario, o confirmación de transferencia
+- Si se pagó en efectivo y no hay otro comprobante: se acepta declaración jurada simple del empleado
+
+3.2 Gastos Inferiores a $30 USD
+- Se acepta declaración simple del empleado sin comprobante adicional
+- El límite mensual acumulado de gastos sin comprobante es $100 USD
+- Si el total mensual supera $100 USD en gastos sin comprobante, se rechaza el excedente
+
+3.3 Gastos de Transporte Público
+- Metro, buses y transporte público: se acepta declaración simple para montos hasta $10 USD por trayecto
+- Taxis y ridesharing (Uber, Cabify, etc.): se requiere recibo digital o captura de pantalla de la aplicación
+- Vuelos: se requiere siempre la confirmación de compra o e-ticket
+
+3.4 Tipos de Documentos Aceptados
+- Factura electrónica oficial con sello del SII (o equivalente según país)
+- Boleta electrónica con sello del SII (o equivalente según país)
+- Recibo de pago de hotel con detalle de noches y tarifa
+- Estado de cuenta bancario (solo para confirmar pago, no como justificativo del gasto)
+- Confirmación de reserva y recibo de aerolínea u hotel en formato electrónico
+- Fotos legibles de documentos físicos en papel
+
+3.5 Documentos NO Aceptados
+- Documentos ilegibles o con información faltante
+- Documentos que no correspondan a la fecha declarada en el formulario
+- Facturas anuladas o con errores sin nota de crédito correspondiente
+- Fotocopias sin cotejo notarial de documentos físicos críticos
+
+===============================================================================
+4. PLAZOS Y TIEMPOS DE PROCESAMIENTO
+===============================================================================
+
+4.1 Plazo para Solicitar el Reembolso
+Los gastos deben solicitarse dentro de los 30 días calendario posteriores a la fecha en que se realizó el gasto. Este plazo es estricto por razones contables y tributarias.
+
+4.2 Gastos con Más de 30 Días de Antigüedad
+Los gastos con antigüedad superior a 30 días requieren aprobación especial del Director de Finanzas. Para obtener esta aprobación excepcional:
+- El empleado debe explicar el motivo del atraso en el correo a finanzas@empresa.com
+- El Director de Finanzas evalúa la justificación en un plazo de 5 días hábiles
+- Gastos con más de 90 días de antigüedad no son reembolsables bajo ninguna circunstancia
+
+4.3 Tiempos de Procesamiento
+Una vez que el supervisor aprueba la solicitud:
+- Revisión por parte de finanzas: 2-3 días hábiles
+- Si finanzas solicita documentación adicional: el contador vuelve al estado "Pendiente" y el plazo se reinicia
+- Una vez aprobado por finanzas: el reembolso se incluye en el próximo ciclo de pago (martes y jueves)
+- Tiempo total estimado desde aprobación del supervisor: 5-7 días hábiles
+
+4.4 Depósito del Reembolso
+- El reembolso se deposita junto al próximo pago de salario si el monto es inferior a $200 USD
+- Si el monto supera $200 USD, el pago se realiza de forma independiente en el próximo ciclo de pagos (martes o jueves)
+- El empleado recibe una notificación por correo cuando el depósito es procesado
+
+===============================================================================
+5. TARJETA CORPORATIVA
+===============================================================================
+
+5.1 Quiénes Pueden Solicitar una Tarjeta Corporativa
+Los empleados que cumplen con al menos uno de estos criterios pueden solicitar una tarjeta corporativa:
+- Realizan más de 4 viajes de negocio al año
+- Tienen gastos recurrentes de representación por su rol
+- Su cargo requiere compras periódicas de materiales o servicios
+- Son líderes de área con gastos operativos regulares
+
+5.2 Proceso de Solicitud de Tarjeta Corporativa
+La solicitud se realiza a través del portal de finanzas en la sección "Tarjetas Corporativas":
+a) Completar el formulario de solicitud indicando el motivo y uso previsto
+b) Obtener aprobación del supervisor directo
+c) Finanzas evalúa la solicitud en un plazo de 10 días hábiles
+d) Si se aprueba, el empleado firma el reglamento de uso de tarjeta corporativa
+e) La tarjeta se entrega personalmente en las oficinas de finanzas
+
+5.3 Uso Correcto de la Tarjeta Corporativa
+La tarjeta corporativa es para gastos de negocio exclusivamente. Su uso incorrecto puede resultar en:
+- Descuento del monto del salario del empleado si el gasto no es justificable
+- Cancelación inmediata de la tarjeta
+- Medidas disciplinarias según la gravedad del caso
+- En casos de fraude, acciones legales
+
+5.4 Reconciliación de Gastos de la Tarjeta
+El empleado debe reconciliar los gastos de la tarjeta en el portal de finanzas dentro de los 5 días hábiles siguientes a cada uso:
+- Ingresar al portal en https://finanzas.empresa.com/tarjeta
+- Asociar cada cargo al formulario de gasto correspondiente
+- Adjuntar los comprobantes de cada transacción
+- Indicar la categoría y justificación de negocio de cada gasto
+
+El incumplimiento reiterado en la reconciliación (más de 3 veces en el año) puede resultar en la cancelación de la tarjeta. La reconciliación mensual completa debe estar al día antes del día 5 de cada mes.
+
+===============================================================================
+6. ANTICIPOS DE VIAJE
+===============================================================================
+
+6.1 Condiciones para Solicitar un Anticipo
+Para viajes programados con gastos proyectados relevantes, el empleado puede solicitar un anticipo de hasta el 80% del monto estimado del viaje. Las condiciones son:
+- El viaje debe estar aprobado por el supervisor
+- La solicitud de anticipo debe hacerse con mínimo 5 días hábiles de anticipación
+- El empleado debe presentar una estimación detallada de los gastos del viaje
+
+6.2 Cómo Solicitar el Anticipo
+La solicitud de anticipo se hace en el portal de finanzas bajo "Anticipos de Viaje":
+a) Completar el formulario con destino, fechas y desglose estimado de gastos
+b) Adjuntar la aprobación del supervisor para el viaje
+c) Finanzas procesa el anticipo en 3-5 días hábiles
+
+6.3 Rendición del Anticipo
+Tras regresar del viaje, el empleado debe:
+a) Rendir los gastos reales incurridos en el portal de finanzas
+b) Adjuntar todos los comprobantes correspondientes
+c) La rendición debe hacerse dentro de los 3 días hábiles posteriores al regreso
+d) Si los gastos reales son menores al anticipo: el saldo se descuenta del siguiente salario o se devuelve al empleado según acuerdo con finanzas
+e) Si los gastos reales superan el anticipo: se procesa un reembolso adicional por la diferencia
+
+===============================================================================
+7. GASTOS NO REEMBOLSABLES
+===============================================================================
+
+Los siguientes gastos NO son reembolsables bajo ninguna circunstancia:
+- Multas de tráfico o infraccciones de cualquier tipo
+- Entretenimiento personal (cine, conciertos, deportes, etc.)
+- Gastos de familiares o acompañantes no relacionados con el negocio
+- Bebidas alcohólicas (excepto en cenas de negocios aprobadas, hasta $20 USD por persona)
+- Gastos en extensiones personales de viajes de negocio (días adicionales por turismo)
+- Pérdida o deterioro de equipos propios del empleado
+- Artículos de lujo no justificables como necesarios para el negocio
+- Suscripciones personales de streaming, música, etc.
+- Gastos de salud o bienestar personal (excepto en casos de accidentes de trabajo)
+- Ropa o indumentaria (excepto uniformes o equipos de protección requeridos por el rol)
+
+===============================================================================
+8. GASTOS EN MONEDA EXTRANJERA
+===============================================================================
+
+8.1 Conversión de Monedas
+Los gastos en moneda extranjera se reembolsan al tipo de cambio oficial del día en que se realizó el gasto:
+- El tipo de cambio de referencia es el publicado por el banco central local al cierre del día del gasto
+- El empleado debe indicar la moneda original en el formulario de reembolso
+- El sistema convierte automáticamente usando la tasa correspondiente a la fecha del gasto
+
+8.2 Gastos en Dólares USD
+El dólar estadounidense es la moneda de referencia para los límites de esta política. Si el empleado incurre en gastos en otras monedas, los límites se aplican sobre el equivalente en USD a la fecha del gasto.
+
+8.3 Diferencias de Tipo de Cambio
+Las diferencias de tipo de cambio entre la fecha del gasto y la fecha del reembolso son absorbidas por la empresa. El empleado siempre se reembolsa al tipo de cambio de la fecha del gasto, no de la fecha de pago.
+
+===============================================================================
+CONTACTO Y SOPORTE
+===============================================================================
+Para consultas sobre el proceso de reembolso:
+- Portal de finanzas: https://finanzas.empresa.com
+- Correo: finanzas@empresa.com
+- Teléfono interno: ext. 2200 (atención de lunes a viernes, 9:00 - 17:00)
+- Para urgencias: el supervisor directo del empleado puede contactar al jefe de finanzas directamente

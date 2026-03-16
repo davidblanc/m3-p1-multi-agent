@@ -1,0 +1,230 @@
+NÓMINA Y PROCESAMIENTO DE PAGOS AL PERSONAL
+Versión 5.0 | Vigente desde: enero 2024 | Área responsable: Recursos Humanos y Finanzas
+
+===============================================================================
+INTRODUCCIÓN
+===============================================================================
+Este documento describe el funcionamiento del sistema de nómina, el calendario de pagos, los procedimientos para gestionar liquidaciones de sueldo, retenciones tributarias, beneficios y comisiones. El objetivo es proveer a todos los empleados la información necesaria para entender su remuneración y resolver las consultas más frecuentes.
+
+===============================================================================
+1. CALENDARIO DE PAGOS DE SALARIO
+===============================================================================
+
+1.1 Fecha de Pago del Salario Base
+El salario base se paga el último día hábil de cada mes. En el caso de que el último día del mes sea sábado, domingo o feriado, el pago se adelanta al último día hábil anterior a esa fecha.
+
+Ejemplos de aplicación:
+- Si el último día del mes es jueves: el pago se realiza ese jueves
+- Si el último día del mes es sábado: el pago se realiza el viernes anterior
+- Si el último día del mes es domingo: el pago se realiza el viernes anterior
+- Si el último día del mes es viernes pero ese viernes es feriado: el pago se realiza el jueves anterior
+
+1.2 Anticipación en la Disponibilidad de la Liquidación
+El detalle de la liquidación de sueldo (lo que recibirás ese mes) está disponible en el portal del empleado 5 días hábiles antes del pago. Esto te permite revisar la liquidación con anticipación y reportar cualquier error antes de que se procese el pago.
+
+1.3 Bonos y Pagos Variables Anuales
+Los bonos anuales de desempeño se pagan en diciembre, junto al último salario del año, en el mismo depósito. Los criterios y montos de los bonos dependen del plan de compensación de cada empleado y de los resultados de la evaluación de desempeño anual.
+
+1.4 Pagos de Finiquito y Desvinculación
+En caso de terminación del contrato, el finiquito se paga según los plazos legales vigentes. El equipo de RRHH informa al empleado los pasos y plazos aplicables en cada caso.
+
+===============================================================================
+2. PORTAL DEL EMPLEADO - ACCESO A LIQUIDACIONES
+===============================================================================
+
+2.1 Cómo Acceder a tus Liquidaciones
+Para ver tus liquidaciones de sueldo históricas y actuales:
+a) Accede a https://portal.empresa.com/mi-cuenta/liquidaciones con tus credenciales corporativas
+b) Selecciona el mes y año de la liquidación que deseas consultar
+c) Haz clic en "Ver liquidación" para acceder al detalle completo
+d) Puedes descargar cada liquidación en formato PDF para tus registros personales
+
+2.2 Qué Incluye Cada Liquidación
+Cada liquidación detalla con precisión los siguientes componentes:
+
+INGRESOS:
+- Salario bruto mensual (según contrato)
+- Horas extra trabajadas y pagadas en el período (si aplica)
+- Bonos del período (variable, comisiones, bonos de puntualidad, etc.)
+- Beneficios incluidos en la remuneración (asignación de movilización, colación, etc.)
+- Gastos de representación fijos (si aplica al cargo)
+
+DESCUENTOS LEGALES:
+- Cotización previsional (AFP o sistema de pensiones equivalente)
+- Cotización de salud (FONASA o ISAPRE según elección del empleado)
+- Impuesto único de segunda categoría (según tabla de tramos vigente)
+- Seguro de cesantía (parte del empleado)
+
+DESCUENTOS VOLUNTARIOS Y OTROS:
+- Préstamos corporativos vigentes (cuotas mensuales)
+- Anticipos de salario descontados
+- Seguro de vida colectivo si aplica
+- Caja de compensación si aplica
+
+TOTAL LÍQUIDO A PAGAR:
+- El monto exacto que será depositado en tu cuenta bancaria registrada
+
+2.3 Cómo Reportar Errores en tu Liquidación
+Si encuentras una discrepancia o error en tu liquidación, debes reportarlo a nomina@empresa.com con el asunto "Error en liquidación [mes/año]" antes del día 20 del mes en curso. El equipo de nómina revisará y corregirá el error si corresponde. Los errores reportados después del día 20 del mes serán corregidos en la liquidación del mes siguiente.
+
+===============================================================================
+3. ACTUALIZACIÓN DE DATOS BANCARIOS
+===============================================================================
+
+3.1 Cómo Cambiar tu Cuenta Bancaria
+Para cambiar la cuenta bancaria donde se deposita tu salario:
+a) Envía un correo a nomina@empresa.com con el asunto exacto: "Cambio de cuenta bancaria - [Tu nombre completo]"
+b) Adjunta al correo:
+   - Comprobante bancario oficial con el número de cuenta, nombre del titular y tipo de cuenta (puede ser el certificado bancario o la cartola con los datos visibles)
+   - Cédula de identidad vigente escaneada por ambos lados
+c) El equipo de nómina verificará los datos y te confirmará el cambio por correo
+
+3.2 Plazos para el Cambio
+- Si la solicitud se recibe antes del día 15 del mes: el cambio toma efecto en el pago de ese mismo mes
+- Si la solicitud se recibe después del día 15 del mes: el cambio toma efecto en el pago del mes siguiente
+
+3.3 Verificación de Seguridad
+Para prevenir fraudes, el equipo de nómina puede llamarte telefónicamente al número registrado en RRHH para verificar la solicitud de cambio de cuenta bancaria antes de procesarla. Si recibes esta llamada, es un procedimiento normal de seguridad.
+
+3.4 Cuentas Bancarias Aceptadas
+Solo se aceptan cuentas bancarias a nombre del empleado (no de terceros). La cuenta puede ser: cuenta corriente, cuenta vista o cuenta RUT (o equivalentes locales). No se aceptan cuentas de ahorro u otros tipos sin autorización especial de RRHH.
+
+===============================================================================
+4. RETENCIONES E IMPUESTOS
+===============================================================================
+
+4.1 La Empresa como Agente Retenedor
+La empresa actúa como agente retenedor de impuestos según la legislación tributaria vigente. Esto significa que calcula, retiene y paga mensualmente al fisco el impuesto correspondiente a los ingresos del empleado, sin que este deba gestionar pagos directos al fisco por su salario de trabajo dependiente.
+
+4.2 Cálculo del Impuesto a la Renta
+El impuesto único de segunda categoría se calcula mensualmente sobre la base imponible del empleado, que se determina de la siguiente manera:
+- Salario bruto mensual
+- Menos: cotizaciones previsionales y de salud (que reducen la base imponible)
+- Igual: base imponible mensual
+- Se aplica la tabla de tasas progresivas vigente publicada por el SII (o equivalente local)
+- El impuesto calculado se descuenta directamente de la remuneración
+
+4.3 Empleados con Otras Fuentes de Ingreso
+Si el empleado tiene ingresos adicionales (honorarios, arrendamiento, inversiones, etc.) que no son procesados por la nómina de la empresa, las retenciones mensuales pueden no ser suficientes para cubrir el impuesto anual total. En ese caso, el empleado debe:
+- Presentar su declaración anual de impuestos directamente ante el SII (o equivalente)
+- Declarar todos sus ingresos del año anterior
+- Pagar o recibir la devolución correspondiente según la diferencia entre lo retenido y lo que corresponde pagar
+
+4.4 Ajuste de Retenciones
+Si el empleado prevé que sus retenciones mensuales no serán suficientes, puede solicitar a nómina que aplique una retención mayor. Esta solicitud es voluntaria y debe hacerse por escrito a nomina@empresa.com.
+
+4.5 Bono Legal (Gratificación)
+En los países donde corresponde pagar gratificación o bono legal (porcentaje de las utilidades de la empresa), la empresa calcula y paga este beneficio de acuerdo a la legislación vigente. El detalle del cálculo está disponible en la liquidación de diciembre.
+
+===============================================================================
+5. CERTIFICADO DE REMUNERACIONES
+===============================================================================
+
+5.1 Certificado Anual para Declaración de Impuestos
+El certificado de remuneraciones del año anterior (necesario para la declaración anual de impuestos) se emite en marzo de cada año. Está disponible en el portal del empleado bajo "Documentos > Certificados > Certificado de remuneraciones anual". El certificado incluye:
+- Total de ingresos brutos del año
+- Total de cotizaciones previsionales y de salud
+- Total de impuesto único retenido y pagado al fisco
+- Otros datos requeridos por la declaración de renta
+
+5.2 Certificado de Remuneraciones para Otros Fines
+Si necesitas un certificado de remuneraciones para fines distintos a la declaración de impuestos (crédito hipotecario, crédito de consumo, arriendo de vivienda, visa, etc.), solicítalo a nomina@empresa.com con el asunto "Solicitud de certificado de remuneraciones - [motivo]". El plazo de entrega es 5 días hábiles desde la solicitud. El certificado se emite en formato PDF con firma digital del Gerente de RRHH.
+
+5.3 Certificado de Antigüedad y Renta
+Para solicitar créditos hipotecarios, algunos bancos requieren un certificado combinado de antigüedad y renta. Este documento también se solicita a nomina@empresa.com y tiene el mismo plazo de entrega.
+
+===============================================================================
+6. PRÉSTAMOS CORPORATIVOS Y ANTICIPOS DE SALARIO
+===============================================================================
+
+6.1 Préstamos Corporativos de Emergencia
+Los préstamos corporativos están diseñados para apoyar a empleados en situaciones de emergencia comprobada (salud, catástrofe natural, urgencia familiar grave). Las condiciones son:
+
+ELEGIBILIDAD: Empleados con al menos 12 meses de antigüedad en la empresa
+MONTO MÁXIMO: Equivalente a 3 salarios mensuales brutos del empleado
+PLAZO DE PAGO: Máximo 12 cuotas mensuales iguales descontadas del salario
+TASA DE INTERÉS: Sin intereses para el empleado (beneficio corporativo)
+APROBACIÓN: Dirección de RRHH y Dirección de Finanzas
+
+Proceso de solicitud:
+a) El empleado envía un correo a rrhh@empresa.com describiendo la situación de emergencia
+b) RRHH evalúa la solicitud y solicita documentación de respaldo si es necesario
+c) Si se aprueba, RRHH lo comunica a Finanzas para el procesamiento del préstamo
+d) El monto se deposita junto al salario del próximo ciclo de pago
+e) Las cuotas comienzan a descontarse en la siguiente liquidación
+
+6.2 Anticipos de Salario
+Los anticipos de salario son adelantos del salario del mes en curso. Las condiciones son:
+
+MONTO MÁXIMO: Hasta el 50% del salario mensual neto
+FRECUENCIA: Máximo 2 anticipos por año calendario
+PLAZO: El anticipo se descuenta íntegramente en la siguiente liquidación
+COSTO: Sin costo para el empleado
+APROBACIÓN: Automática a través del portal del empleado (sujeto a disponibilidad según ciclo)
+
+Proceso de solicitud de anticipo:
+a) Accede al portal del empleado en https://portal.empresa.com/mi-cuenta/anticipo
+b) Ingresa el monto solicitado (máximo 50% del salario neto)
+c) El sistema verifica automáticamente que no hayas superado el límite anual de 2 anticipos
+d) Si se aprueba, el depósito se realiza en 2-3 días hábiles
+
+===============================================================================
+7. COMISIONES Y COMPENSACIÓN VARIABLE
+===============================================================================
+
+7.1 Cálculo de Comisiones de Ventas
+Las comisiones de ventas se calculan según el plan de compensación variable (PCV) definido para cada rol comercial. Los PCV se comunican a cada empleado al inicio del año o al inicio de su contrato. El cálculo de comisiones puede basarse en: ventas cerradas en el período, cumplimiento de cuota asignada, margen de las ventas, o una combinación de factores según el plan.
+
+7.2 Período de Devengo y Pago de Comisiones
+Las comisiones se devengan según el hito definido en el PCV de cada rol:
+- Para algunos roles: la comisión se devenga al momento del cierre de la venta
+- Para otros roles: la comisión se devenga cuando el cliente paga la factura correspondiente
+
+Independientemente del momento de devengo, las comisiones calculadas en un mes se pagan en la liquidación del mes siguiente. Ejemplo: las comisiones devengadas en enero se pagan en la liquidación de febrero.
+
+7.3 Detalle del Cálculo de Comisiones
+El detalle del cálculo de comisiones está disponible en el portal del empleado bajo "Mi Compensación > Detalle de Comisiones". El reporte muestra:
+- Ventas o transacciones que generaron comisión en el período
+- Monto de cada transacción
+- Tasa de comisión aplicada
+- Comisión resultante por cada transacción
+- Total de comisiones del período
+
+7.4 Disputas en el Cálculo de Comisiones
+Si el empleado detecta una discrepancia entre lo que calcula según su PCV y lo que aparece en el sistema:
+a) Debe reportarlo a nomina@empresa.com con asunto "Disputa comisión [mes/año]"
+b) El plazo para reportar es dentro de los 10 días hábiles posteriores al pago de la comisión
+c) El equipo de compensación revisará el caso y responderá en un plazo de 10 días hábiles
+d) Si hay un error, se corregirá en la siguiente liquidación
+
+7.5 Otros Bonos Variables
+Además de las comisiones de ventas, algunos roles tienen bonos variables asociados a objetivos de gestión (OKRs, KPIs). Estos bonos se calculan y pagan según el ciclo definido en cada programa (mensual, trimestral o anual).
+
+===============================================================================
+8. GASTOS DE REPRESENTACIÓN FIJOS Y BENEFICIOS EN LIQUIDACIÓN
+===============================================================================
+
+8.1 Asignación de Gastos de Representación
+Algunos cargos incluyen una asignación mensual fija de gastos de representación. Esta asignación:
+- Aparece en la liquidación como ítem separado "Asignación de gastos de representación"
+- Su monto y condiciones están definidos en el contrato individual del empleado
+- Está sujeta al tratamiento tributario que corresponda según la legislación vigente
+- No requiere rendición de gastos (es una asignación fija, no un reembolso)
+
+8.2 Beneficios No Remuneracionales
+Algunos beneficios de la empresa no son remuneracionales (no constituyen ingreso tributable ni cotizable). Estos se mencionan en la liquidación de forma informativa pero no afectan la base imponible:
+- Seguro de vida colectivo pagado por la empresa
+- Contribuciones adicionales de la empresa a salud o bienestar si aplica
+- Beneficios en especie (servicio de alimentación, transporte corporativo, etc.)
+
+8.3 Asignaciones por Trabajo Remoto
+Para empleados en modalidad de trabajo remoto o mixto, puede aplicar una asignación mensual de trabajo remoto para compensar gastos de conectividad y espacio de trabajo. El monto y condiciones están definidos en la política de trabajo remoto y en el contrato individual.
+
+===============================================================================
+CONTACTO NÓMINA Y COMPENSACIONES
+===============================================================================
+- Consultas de nómina: nomina@empresa.com
+- Consultas de RRHH y beneficios: rrhh@empresa.com
+- Portal del empleado: https://portal.empresa.com
+- Teléfono interno: ext. 2300 (lunes a viernes, 9:00 - 17:00)
+- Para urgencias fuera de horario: contactar al jefe de RRHH directamente

@@ -1,0 +1,31 @@
+REGLAMENTO INTERNO DE TRABAJO
+
+1. HORARIO LABORAL
+El horario de trabajo estándar es de lunes a viernes, de 9:00 a 18:00 horas, con 1 hora de descanso para almuerzo entre las 13:00 y 14:00. Los empleados en trabajo remoto deben estar disponibles y responder comunicaciones dentro de este horario. El horario flexible (flextime) permite iniciar la jornada entre las 8:00 y 10:00, con fin de jornada entre las 17:00 y 19:00, con aprobación del supervisor.
+
+2. ASISTENCIA Y PUNTUALIDAD
+Los empleados deben registrar su entrada y salida a través del sistema de control de acceso. Tres llegadas tarde no justificadas en un mes constituyen una falta leve. Ausencias injustificadas: primera ausencia = llamada de atención verbal; segunda ausencia en 3 meses = amonestación escrita; tercera ausencia = suspensión sin goce de sueldo de 1 día; cuarta ausencia = suspensión de 3 días; quinta ausencia = causal de despido justificado.
+
+3. CÓDIGO DE VESTIMENTA
+El código de vestimenta es casual de negocios. En reuniones con clientes o eventos corporativos, se requiere vestimenta de negocios formal. Están prohibidas: prendas con mensajes ofensivos o inapropiados, ropa de playa, ropa deportiva (excepto viernes casual), calzado sin cerrar. Los empleados en roles de cara al cliente deben seguir las guías específicas de presentación de su área.
+
+4. USO DE RECURSOS TECNOLÓGICOS
+Los equipos y sistemas de la empresa son para uso laboral exclusivo. El uso ocasional personal es tolerado si no interfiere con la productividad y no involucra contenido inapropiado. Está estrictamente prohibido: instalar software no autorizado, acceder a sitios web pornográficos o de juegos de azar, compartir credenciales de acceso, almacenar información confidencial en dispositivos personales, usar los recursos de la empresa para actividades comerciales propias.
+
+5. CONFIDENCIALIDAD E INFORMACIÓN PRIVILEGIADA
+Toda la información relacionada con clientes, estrategias, código fuente, datos financieros y procesos internos es confidencial. Los empleados firman un acuerdo de confidencialidad al inicio de la relación laboral. La violación de la confidencialidad es causal de despido inmediato y puede resultar en acciones legales. La obligación de confidencialidad persiste 2 años después del término del contrato.
+
+6. CONFLICTOS DE INTERÉS
+Los empleados deben declarar cualquier relación con competidores, proveedores o clientes que pueda generar un conflicto de interés. No se permite: trabajar simultáneamente para un competidor directo, recibir regalos o beneficios de proveedores superiores a $50 USD, participar en decisiones de contratación cuando existe relación personal con el candidato.
+
+7. ACOSO LABORAL Y SEXUAL
+La empresa tiene política de tolerancia cero hacia el acoso laboral y sexual. Los empleados pueden reportar situaciones de acoso a RR.HH. o a través del canal anónimo disponible en el portal del empleado. Toda denuncia es investigada con confidencialidad. Las sanciones van desde amonestación escrita hasta despido inmediato según la gravedad.
+
+8. PROCEDIMIENTO DISCIPLINARIO
+El proceso disciplinario sigue estas etapas: conversación informal con el supervisor, amonestación verbal registrada en RR.HH., amonestación escrita con copia en el expediente, suspensión sin goce de sueldo (1 a 5 días), despido justificado. En casos graves (robo, fraude, violencia, acoso grave), se puede proceder directamente al despido.
+
+9. SALUD Y SEGURIDAD EN EL TRABAJO
+Todos los empleados deben completar la inducción de seguridad al inicio de su empleo. Los empleados deben reportar inmediatamente al supervisor cualquier condición insegura. El uso de EPP (equipos de protección personal) es obligatorio en áreas donde se requiera. Los accidentes laborales deben reportarse dentro de las 24 horas siguientes.
+
+10. COMUNICACIÓN INTERNA
+La empresa usa Slack como herramienta principal de comunicación interna. El correo corporativo es para comunicaciones formales y con externos. Los empleados deben responder mensajes dentro de las 4 horas en horario laboral. Las reuniones deben agendarse con mínimo 24 horas de anticipación, con agenda clara incluida en la invitación.

@@ -1,0 +1,209 @@
+POLÍTICA DE GASTOS CORPORATIVOS
+Versión 4.1 | Vigente desde: enero 2024 | Área responsable: Dirección de Finanzas
+
+===============================================================================
+INTRODUCCIÓN Y ALCANCE
+===============================================================================
+Esta política establece los lineamientos, límites y procedimientos para todos los gastos corporativos realizados por empleados de la empresa en el ejercicio de sus funciones. Aplica a todos los empleados a tiempo completo, a tiempo parcial y contratistas que incurran en gastos reembolsables o que usen recursos corporativos.
+
+El objetivo de esta política es garantizar que los recursos de la empresa se usen de forma eficiente, transparente y alineada con los objetivos del negocio, manteniendo altos estándares de control interno y cumplimiento normativo.
+
+===============================================================================
+1. PRINCIPIOS GENERALES
+===============================================================================
+Todos los gastos corporativos deben cumplir con los siguientes principios fundamentales:
+
+1.1 Necesidad de Negocio
+El gasto debe ser directamente necesario para el desempeño de las funciones del empleado o para el logro de un objetivo de negocio específico. Los gastos de conveniencia personal o que podrían evitarse sin afectar el negocio no son aceptados.
+
+1.2 Razonabilidad
+El monto del gasto debe ser razonable y proporcional. Los empleados deben actuar como si gastaran su propio dinero y buscar siempre la alternativa más costo-eficiente que cumpla el objetivo de negocio. Se esperan comportamientos como: reservar vuelos con anticipación para obtener mejores tarifas, elegir hoteles de categoría adecuada pero sin lujos innecesarios, y buscar opciones de transporte económicas pero seguras.
+
+1.3 Autorización
+Todo gasto corporativo debe estar debidamente autorizado antes de incurrirse, excepto en los casos de emergencia definidos en esta política. La autorización verbal del supervisor es válida para emergencias, pero debe ser documentada en el portal de finanzas dentro de las 24 horas.
+
+1.4 Documentación
+Todo gasto debe estar correctamente documentado con los comprobantes requeridos según el monto y la categoría. Ver sección de documentación en el proceso de reembolso de gastos para el detalle.
+
+===============================================================================
+2. VIAJES DE NEGOCIO - PASAJES AÉREOS
+===============================================================================
+
+2.1 Clase de Vuelo
+Las reglas de clase de vuelo según el nivel del empleado son:
+
+VUELOS NACIONALES (todos los empleados):
+- Clase económica en todos los vuelos nacionales sin excepción
+- No se reembolsan upgrades a clase ejecutiva en vuelos nacionales
+
+VUELOS INTERNACIONALES (duración menor a 6 horas):
+- Clase económica para todos los niveles
+- Se pueden usar puntos o millas personales para upgrades a costo cero para la empresa
+
+VUELOS INTERNACIONALES (duración mayor a 6 horas):
+- Niveles 1-3 (Analista, Senior, Especialista): clase económica; se acepta tarifa de clase ejecutiva solo si el precio es similar al de clase económica (diferencia menor al 20%)
+- Niveles 4-5 (Gerente, Director): clase ejecutiva permitida
+- Nivel 6+ (VP, C-Level): clase ejecutiva; se puede considerar primera clase con aprobación del CEO para vuelos de más de 12 horas
+
+2.2 Reservas y Anticipación
+- Las reservas de vuelos deben hacerse con mínimo 14 días de anticipación cuando sea posible
+- Para reservas entre 7 y 14 días: se acepta sin justificación adicional
+- Para reservas con menos de 7 días de anticipación: se debe documentar la razón de la urgencia
+- Reservas de última hora (menos de 48 horas) deben tener aprobación del Director del área
+
+2.3 Plataformas de Reserva
+Las reservas deben hacerse a través del portal corporativo de viajes https://viajes.empresa.com para aprovechar las tarifas negociadas. Si hay una tarifa mejor en otra plataforma, el empleado debe informar a viajes@empresa.com para validar antes de comprar.
+
+2.4 Cambios y Cancelaciones
+Los costos de cambio o cancelación de vuelos por razones personales no son reembolsables. Los cambios por razones de negocio (el cliente cancela, la reunión se reprograma) son reembolsables con documentación del motivo.
+
+===============================================================================
+3. VIAJES DE NEGOCIO - ALOJAMIENTO
+===============================================================================
+
+3.1 Categoría de Hotel
+El hotel seleccionado debe corresponder a:
+- Categoría 3-4 estrellas (o equivalente en plataformas de booking)
+- Ubicación: debe estar razonablemente cerca del lugar de las reuniones o del evento (no más de 30 minutos de transporte)
+- Hoteles de 5 estrellas requieren justificación y aprobación del Director del área
+
+3.2 Límites de Precio por Noche (incluye impuestos)
+Las siguientes son las tarifas máximas permitidas por noche:
+
+CIUDADES NACIONALES ESTÁNDAR: $120 USD por noche
+CIUDADES NACIONALES DE ALTO COSTO (capital y ciudades principales): $150 USD por noche
+CIUDADES EXTRANJERAS ESTÁNDAR: $150 USD por noche
+CIUDADES DE ALTO COSTO INTERNACIONAL:
+- Nueva York, San Francisco, Los Angeles, Boston: $250 USD por noche
+- Londres, Zúrich, Ginebra, Oslo: $280 USD por noche
+- Tokio, Singapur, Hong Kong: $220 USD por noche
+- París, Amsterdam, Copenhague: $230 USD por noche
+- Otras ciudades de alto costo: $200 USD por noche
+
+Si no se encuentra alojamiento dentro del límite por razones de disponibilidad (evento masivo, feria, congreso), el empleado debe notificar a viajes@empresa.com para solicitar una excepción antes de hacer la reserva.
+
+3.3 Portal de Reservas
+Las reservas de hotel deben hacerse a través del portal corporativo de viajes. Esto permite:
+- Aprovechar tarifas negociadas con cadenas hoteleras
+- Centralizar la facturación
+- Simplificar la reconciliación del gasto
+
+===============================================================================
+4. VIAJES DE NEGOCIO - VIÁTICOS
+===============================================================================
+
+4.1 Qué Cubren los Viáticos
+Los viáticos son una asignación diaria que cubre los gastos de subsistencia del empleado durante el viaje, incluyendo: alimentación (desayuno, almuerzo, cena y colaciones), transporte local (taxi, metro, bus para desplazamientos durante el día), propinas razonables. Los viáticos NO cubren el hospedaje ni los pasajes de viaje (esos se gestionan por separado).
+
+4.2 Montos de Viáticos por Destino
+
+CIUDADES NACIONALES (fuera de la ciudad de residencia del empleado):
+- $80 USD por día completo (llegada y salida en el mismo día)
+- $80 USD por día completo cuando se pernocta
+
+CIUDADES EXTRANJERAS ESTÁNDAR (Latinoamérica, Europa del Este, Asia emergente):
+- $120 USD por día completo
+
+CIUDADES EXTRANJERAS DE ALTO COSTO:
+- Nueva York, San Francisco, Londres, Zúrich, Tokio, Singapur, Hong Kong: $180 USD por día
+- París, Amsterdam, Sydney, Copenhague: $160 USD por día
+- Ciudad de México, São Paulo, Buenos Aires, Bogotá, Lima: $100 USD por día
+
+4.3 Días Parciales
+Para días de llegada o salida donde el empleado no pasa el día completo en el destino, se aplica el 50% del viático diario si el empleado llega después de las 14:00 o sale antes de las 14:00.
+
+4.4 Compatibilidad con Reembolsos de Alimentación
+Si el empleado recibe viáticos para un período determinado, NO puede solicitar reembolsos adicionales de alimentación para esos mismos días. Los viáticos cubren la totalidad de los gastos de subsistencia diarios.
+
+===============================================================================
+5. ENTRETENIMIENTO DE CLIENTES Y SOCIOS
+===============================================================================
+
+5.1 Condiciones Generales
+Los gastos de entretenimiento de clientes, socios comerciales o candidatos a cargos relevantes deben cumplir con:
+- Aprobación previa del supervisor directo (la aprobación verbal debe documentarse en el portal)
+- Proporcionalidad con el nivel e importancia de la relación comercial
+- Documentación completa: lista de asistentes, empresa que representan, objetivo del encuentro
+- Clara justificación de negocio
+
+5.2 Límites por Tipo de Evento
+Los montos máximos permitidos por persona (impuestos incluidos) son:
+
+DESAYUNO DE NEGOCIOS: $25 USD por persona
+ALMUERZO DE NEGOCIOS: $50 USD por persona
+CENA DE NEGOCIOS: $100 USD por persona
+EVENTO DEPORTIVO O CULTURAL (entradas): $80 USD por persona
+EVENTO ESPECIAL O CORPORATIVO: solicitar aprobación específica según el monto
+
+En todos los casos, la proporción de empleados vs. clientes debe ser razonable. No se acepta un gasto de entretenimiento donde los empleados de la empresa superen en número a los invitados de la contraparte.
+
+5.3 Bebidas Alcohólicas
+Las bebidas alcohólicas en eventos de negocios son reembolsables hasta $20 USD por persona en el contexto de una cena o evento autorizado. La bebida alcohólica no es reembolsable en ningún otro contexto.
+
+5.4 Aprobación Previa
+Los gastos de entretenimiento que no cuenten con aprobación documentada antes del evento pueden ser rechazados. En casos de urgencia donde no fue posible obtener la aprobación antes, el empleado debe documentar las circunstancias con detalle.
+
+===============================================================================
+6. EQUIPOS Y MATERIALES DE TRABAJO
+===============================================================================
+
+6.1 Escala de Aprobaciones para Compras
+El nivel de aprobación requerido según el monto de la compra es:
+
+HASTA $100 USD: El empleado puede comprar y solicitar reembolso sin aprobación previa. Debe documentar la justificación de negocio en el portal.
+
+ENTRE $100 Y $500 USD: Requiere aprobación escrita del supervisor directo antes de realizar la compra. El empleado envía solicitud por correo o por el portal y espera confirmación.
+
+ENTRE $500 Y $2,000 USD: Requiere aprobación del gerente del área (no solo el supervisor directo). Se debe adjuntar al menos una cotización del proveedor.
+
+ENTRE $2,000 Y $10,000 USD: Requiere aprobación del Director del área y del Director de Finanzas. Se deben presentar mínimo 3 cotizaciones comparativas.
+
+MÁS DE $10,000 USD: Requiere proceso formal de adquisiciones con RFP (solicitud de propuesta), aprobación del VP o C-Level correspondiente y del Director de Finanzas.
+
+6.2 Software y Herramientas Digitales
+Las compras de software, suscripciones a plataformas digitales o servicios cloud siempre requieren aprobación del área de IT, independientemente del monto. Esto aplica incluso para herramientas de bajo costo como plugins, aplicaciones o extensiones. La razón es garantizar la seguridad informática y la compatibilidad con la infraestructura corporativa.
+
+6.3 Equipos Personales para Trabajo
+La empresa provee los equipos necesarios para el trabajo (computador, celular si aplica). Si un empleado necesita equipos adicionales o de reemplazo, debe solicitarlos a través del área de IT y no comprarlos por su cuenta para solicitar reembolso.
+
+===============================================================================
+7. DONACIONES Y PATROCINIOS
+===============================================================================
+
+7.1 Donaciones a Nombre de la Empresa
+La empresa no reembolsa donaciones realizadas por empleados a nombre de la empresa sin autorización expresa. Los empleados no pueden comprometer recursos o reputación de la empresa en causas externas sin pasar por el proceso de aprobación.
+
+7.2 Patrocinios Corporativos
+Los patrocinios a eventos, organizaciones o causas deben seguir el proceso de aprobación del área de marketing y comunicaciones. El proceso incluye evaluación del alineamiento con los valores corporativos y el presupuesto disponible.
+
+7.3 Membresías Profesionales
+Las membresías a asociaciones o cámaras profesionales directamente relacionadas con el rol del empleado son reembolsables con aprobación del supervisor y dentro del presupuesto del área.
+
+===============================================================================
+8. CONTROLES, AUDITORÍA Y CONSECUENCIAS
+===============================================================================
+
+8.1 Auditorías Aleatorias
+El área de finanzas realiza auditorías aleatorias de gastos durante el año. En cada auditoría se puede revisar cualquier solicitud de reembolso de cualquier empleado, independientemente del cargo o antigüedad. Los empleados auditados deben cooperar completamente y proveer cualquier documentación adicional solicitada.
+
+8.2 Gastos Sujetos a Revisión Especial
+Los siguientes tipos de gastos siempre son revisados con especial atención:
+- Reembolsos de más de $1,000 USD en una sola solicitud
+- Múltiples reembolsos del mismo tipo en períodos cortos
+- Gastos en fines de semana sin justificación clara de negocio
+- Gastos en rubros inusuales para el rol del empleado
+- Reembolsos solicitados cerca del límite de montos que requieren mayor aprobación
+
+8.3 Consecuencias del Incumplimiento
+El incumplimiento de esta política puede resultar en:
+- Rechazo del reembolso y descuento del monto gastado del salario del empleado
+- Advertencia formal en el expediente del empleado
+- Cancelación de tarjeta corporativa si aplica
+- En casos graves de fraude o uso indebido: terminación del contrato y/o acciones legales
+
+===============================================================================
+ACTUALIZACIONES Y EXCEPCIONES
+===============================================================================
+Esta política se actualiza anualmente o cuando hay cambios regulatorios relevantes. Las excepciones a cualquier aspecto de esta política deben ser solicitadas por escrito al Director de Finanzas con copia al Director del área del empleado.
+
+Para consultas: finanzas@empresa.com | ext. 2200

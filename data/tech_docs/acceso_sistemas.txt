@@ -1,0 +1,31 @@
+GUÍA DE ACCESO A SISTEMAS CORPORATIVOS
+
+1. SISTEMAS PRINCIPALES DE LA EMPRESA
+La empresa cuenta con los siguientes sistemas corporativos que los empleados usan en su trabajo diario. Portal del Empleado (https://portal.empresa.com): acceso a información personal, liquidaciones, solicitudes de RR.HH. Sistema de Gestión de Proyectos - Jira (https://empresa.atlassian.net): seguimiento de tareas, proyectos y sprints. Documentación - Confluence (https://empresa.atlassian.net/wiki): base de conocimiento y documentación interna. Comunicación - Slack: mensajería interna y canales de equipo. Repositorios de Código - GitHub Enterprise (https://github.empresa.com): código fuente y control de versiones. Sistema de Tickets de Soporte (https://soporte.empresa.com): solicitudes a IT, RR.HH. y otros departamentos. Finanzas (https://finanzas.empresa.com): reembolsos, anticipos y gestión financiera del empleado.
+
+2. PRIMER ACCESO Y ONBOARDING
+Al incorporarte a la empresa, IT configura tus accesos en las primeras horas del primer día. Recibirás por correo (en tu email personal registrado) las credenciales iniciales para el portal corporativo. En el primer día debes: activar tu cuenta en el portal del empleado, cambiar la contraseña inicial por una personal y segura, configurar el doble factor de autenticación (2FA), verificar que puedes acceder a los sistemas indicados en el onboarding. Si tienes problemas de acceso el primer día, contacta directamente al equipo de IT en el área de helpdesk.
+
+3. SOLICITUD DE ACCESO A SISTEMAS ADICIONALES
+No todos los sistemas están disponibles para todos los empleados; el acceso depende del rol y la necesidad. Para solicitar acceso a un sistema adicional: accede al portal de IT en https://soporte.empresa.com, selecciona "Accesos - Solicitud de acceso", indica el sistema, justificación y nivel de acceso requerido. Tu supervisor recibirá la solicitud para aprobarla. IT la gestiona con el administrador del sistema correspondiente. El tiempo de gestión es de 1-3 días hábiles según la complejidad.
+
+4. ACCESO TEMPORAL PARA PROYECTOS
+Para proyectos específicos que requieren acceso temporal a sistemas fuera del alcance habitual: el líder del proyecto solicita el acceso temporal especificando la fecha de inicio y fin, el acceso se otorga con los permisos mínimos necesarios, al finalizar el proyecto, los accesos temporales se revocan automáticamente. Los accesos temporales se registran y auditan por el área de seguridad.
+
+5. GESTIÓN DE SESIONES ACTIVAS
+Buenas prácticas para la gestión de sesiones: cierra sesión en todos los sistemas al terminar el día de trabajo, no dejes sesiones abiertas en computadores compartidos o de acceso público, si cambias de dispositivo, verifica que las sesiones anteriores estén cerradas en el portal de cuenta, revisa periódicamente los dispositivos autorizados en tu cuenta en https://cuenta.empresa.com/dispositivos.
+
+6. ACCESO DESDE DISPOSITIVOS PERSONALES
+El acceso a sistemas corporativos desde dispositivos personales está limitado y controlado. Sistemas accesibles desde dispositivos personales (con VPN y 2FA): correo corporativo vía webmail, Slack (aplicación móvil con cuenta corporativa), portal del empleado. Sistemas NO accesibles desde dispositivos personales: repositorios de código, sistemas de producción, bases de datos corporativas. Si necesitas acceso desde un dispositivo personal por una situación de emergencia, solicita aprobación al supervisor y notifica a IT.
+
+7. MANTENIMIENTO PROGRAMADO Y VENTANAS DE CAMBIO
+Los sistemas corporativos tienen ventanas de mantenimiento programadas. El mantenimiento rutinario ocurre los sábados entre las 23:00 y las 03:00 del domingo. Los cambios mayores se programan con al menos 5 días de aviso. IT notifica por correo y Slack los mantenimientos que afecten la disponibilidad de sistemas. Para emergencias fuera del horario de mantenimiento, el equipo de IT tiene guardia disponible 24/7. Si un sistema crítico está caído fuera del horario de mantenimiento, abre un ticket urgente o llama a la línea de guardia.
+
+8. ACCESO DE PROVEEDORES Y TERCEROS
+Los proveedores y consultores externos que necesitan acceso a sistemas corporativos siguen un proceso especial. El responsable del área debe solicitar el acceso indicando: datos del proveedor, sistemas y nivel de acceso requerido, duración del acceso, justificación de negocio. El acceso de proveedores es siempre temporal, con fecha de expiración, y se registra en el sistema de gestión de proveedores. Los proveedores firman un acuerdo de confidencialidad antes de recibir cualquier acceso.
+
+9. HERRAMIENTAS DE COLABORACIÓN EXTERNA
+Para colaborar con clientes y proveedores externos que no tienen acceso a los sistemas internos: usa el correo corporativo para comunicaciones formales, para compartir documentos grandes usa el servicio de transferencia segura de archivos (https://files.empresa.com), para videollamadas usa Zoom (no Slack, que es interno), para proyectos colaborativos con clientes, solicita a IT la creación de un espacio colaborativo en Confluence o un repositorio privado de GitHub. Nunca uses servicios no autorizados (Dropbox personal, Google Drive personal, WhatsApp) para compartir información corporativa con externos.
+
+10. BAJA Y OFFBOARDING
+Cuando un empleado sale de la empresa (renuncia, término de contrato), IT inicia el proceso de revocación de accesos. El día de la salida se revocan: todos los accesos a sistemas internos, el correo corporativo, la VPN, el acceso a repositorios de código. Durante los 7 días anteriores a la salida, el empleado debe transferir el trabajo pendiente y documentar el estado de sus proyectos. IT guarda una copia de los datos del equipo del empleado por 30 días en caso de necesidad de recuperación. Está estrictamente prohibido llevarse información corporativa (código, datos de clientes, documentos confidenciales) al momento de la salida.

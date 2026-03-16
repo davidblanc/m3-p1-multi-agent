@@ -1,0 +1,25 @@
+PROCESO DE SOLICITUD DE EQUIPOS Y HARDWARE
+
+1. EQUIPO ESTÁNDAR DE ONBOARDING
+Todo empleado nuevo recibe al inicio un equipo estándar según su rol: Desarrolladores/Ingenieros: MacBook Pro 14" M3 + monitor externo 27" + teclado y mouse inalámbricos + audífonos con cancelación de ruido. Diseñadores: iMac 27" o MacBook Pro 16" M3 + tableta gráfica + monitor calibrado. Roles de negocio/operaciones: MacBook Air M2 o ThinkPad X1 Carbon + monitor 24". El equipo es propiedad de la empresa y debe ser devuelto al término del contrato.
+
+2. SOLICITUD DE EQUIPO ADICIONAL O REEMPLAZO
+Para solicitar equipo adicional o reemplazo del existente: abre un ticket en https://soporte.empresa.com, categoría "Hardware - Solicitud de equipo". Detalla: tipo de equipo solicitado, justificación de la necesidad, urgencia (normal: 5-10 días hábiles, urgente: 1-2 días hábiles con costo adicional). Tu supervisor debe aprobar la solicitud. IT evalúa disponibilidad en inventario y coordina la entrega.
+
+3. EQUIPOS PARA TRABAJO REMOTO
+Los empleados aprobados para trabajo remoto pueden solicitar un kit de home office: monitor adicional (1 por empleado), teclado y mouse (si no fueron incluidos en el kit inicial), soporte para laptop, hub USB. La solicitud se hace a través del portal de IT. Los equipos deben usarse exclusivamente para trabajo y deben estar asegurados en el hogar.
+
+4. MANTENIMIENTO Y REPARACIONES
+Para reportar un equipo con problemas técnicos: abre un ticket en https://soporte.empresa.com, categoría "Hardware - Falla técnica". Describe el problema con detalle. IT puede: resolver el problema de forma remota, enviar un técnico, solicitar que lleves el equipo al helpdesk, proporcionar un equipo de reemplazo temporario. Si el equipo fue dañado por descuido del empleado, puede aplicarse un costo de reparación.
+
+5. EQUIPOS MÓVILES (CELULARES Y TABLETS)
+Los roles que requieren celular corporativo tienen acceso a un smartphone de gama media. La línea corporativa es para uso laboral; el uso personal moderado es permitido. Los datos de la línea corporativa son limitados; el uso excesivo puede generar cargos adicionales al empleado. Las tablets son asignadas para roles específicos (ventas de campo, soporte on-site) previa aprobación gerencial.
+
+6. ACCESORIOS Y PERIFÉRICOS
+Para solicitar accesorios (mouse, teclado, hub, adaptadores, cables): abre un ticket en el portal de IT. El tiempo de entrega es de 3-5 días hábiles desde el inventario interno; si no hay stock, 7-15 días hábiles. Para accesorios de bajo costo (menor a $30 USD), el empleado puede comprar y solicitar reembolso a finanzas.
+
+7. DEVOLUCIÓN DE EQUIPOS
+Al término del contrato, el empleado debe devolver todos los equipos de la empresa en el último día laboral. El estado del equipo es evaluado por IT. Daños más allá del desgaste normal pueden ser descontados del finiquito. El empleado debe eliminar toda información personal del equipo antes de la devolución; IT realiza una limpieza de datos.
+
+8. INVENTARIO Y CUSTODIA
+El empleado firma un acta de recepción de equipos al recibirlos. Es responsable de su cuidado y custodia. Debe reportar inmediatamente cualquier pérdida o robo a IT y a su supervisor. En caso de robo con denuncia policial, la empresa asume el costo del reemplazo. Sin denuncia, el costo puede ser asumido por el empleado.

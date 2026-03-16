@@ -1,0 +1,27 @@
+MANUAL DE USO DE VPN CORPORATIVA
+
+1. ¿QUÉ ES LA VPN CORPORATIVA?
+La VPN (Virtual Private Network) es una herramienta que crea un túnel seguro entre tu dispositivo y la red interna de la empresa. Permite acceder a recursos internos (servidores, sistemas, bases de datos) de forma segura desde cualquier lugar con conexión a internet. Es obligatorio usar la VPN siempre que accedas a sistemas internos desde fuera de la oficina.
+
+2. INSTALACIÓN DE LA VPN
+Para Windows: descarga el cliente desde el portal interno en https://intranet.empresa.com/vpn. Ejecuta el instalador como administrador. Sigue los pasos del asistente de instalación. Al finalizar, aparece el ícono de VPN en la bandeja del sistema.
+Para Mac: descarga el paquete .dmg desde el portal. Arrastra la aplicación a tu carpeta de Aplicaciones. Al primer inicio, acepta los permisos de red solicitados.
+Para Linux (Ubuntu/Debian): abre la terminal y ejecuta los comandos indicados en el portal de IT. La configuración requiere instalar openconnect y configurar el perfil.
+
+3. CONEXIÓN A LA VPN
+Abre el cliente VPN. Ingresa el servidor: vpn.empresa.com. Ingresa tu usuario corporativo (el mismo del correo: nombre.apellido@empresa.com). Ingresa tu contraseña corporativa. Si tienes habilitado el doble factor de autenticación (2FA), ingresa el código de tu aplicación autenticadora. Haz clic en "Conectar". El ícono debe cambiar a verde cuando la conexión es exitosa.
+
+4. DOBLE FACTOR DE AUTENTICACIÓN (2FA)
+El 2FA es obligatorio para el acceso a la VPN. Usa Google Authenticator o Microsoft Authenticator. Para configurar el 2FA: accede al portal de gestión de cuenta en https://cuenta.empresa.com, ve a "Seguridad", haz clic en "Configurar 2FA", escanea el código QR con tu aplicación autenticadora. Guarda los códigos de recuperación en un lugar seguro.
+
+5. PERFILES DE VPN
+Existen dos perfiles: VPN Completa (Full Tunnel): todo el tráfico de internet pasa por la VPN. Recomendado para trabajos con datos sensibles. VPN Dividida (Split Tunnel): solo el tráfico interno pasa por la VPN, el resto va directo a internet. Recomendado para videollamadas y uso general. Tu supervisor indica qué perfil usar según tu rol.
+
+6. PROBLEMAS COMUNES Y SOLUCIONES
+"No puedo conectarme": verifica que tu contraseña no haya expirado iniciando sesión en el portal corporativo. Si expiró, resetéala antes de intentar conectarte a la VPN. "Conexión lenta": prueba cambiar del perfil Full Tunnel a Split Tunnel. "Error de certificado": actualiza el cliente VPN descargando la última versión desde el portal. "No accedo a un sistema interno aunque esté conectado": verifica que el sistema sea accesible desde la VPN con el equipo de IT. "La VPN se desconecta sola": verifica tu conexión a internet; la VPN requiere conexión estable de mínimo 10 Mbps.
+
+7. BUENAS PRÁCTICAS DE SEGURIDAD
+Desconéctate de la VPN cuando termines de usarla. No compartas tus credenciales con nadie, ni siquiera con el equipo de IT (IT nunca te pedirá tu contraseña). No uses la VPN de la empresa en redes públicas no seguras sin antes usar una VPN personal de confianza. Reporta inmediatamente a IT si sospechas que tus credenciales fueron comprometidas.
+
+8. SOPORTE
+Para soporte con la VPN: abre un ticket en el sistema de soporte en https://soporte.empresa.com, categoría "Conectividad - VPN". Tiempo de respuesta esperado: 4 horas en horario laboral. Para urgencias que impidan completamente el trabajo: llama a la línea de soporte IT al +56 2 XXXX XXXX.

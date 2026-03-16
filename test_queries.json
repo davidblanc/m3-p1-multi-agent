@@ -1,0 +1,62 @@
+[
+  {
+    "query": "¿Cuántos días de vacaciones tengo derecho al año?",
+    "expected_intent": "hr",
+    "description": "Pregunta directa sobre política de vacaciones"
+  },
+  {
+    "query": "¿Cómo funciona el proceso de onboarding para nuevos empleados?",
+    "expected_intent": "hr",
+    "description": "Pregunta sobre proceso de incorporación"
+  },
+  {
+    "query": "¿Qué beneficios de salud ofrece la empresa?",
+    "expected_intent": "hr",
+    "description": "Pregunta sobre beneficios de seguro médico"
+  },
+  {
+    "query": "¿Qué pasa con las vacaciones si me enfermo durante el período vacacional?",
+    "expected_intent": "hr",
+    "description": "Política de vacaciones + incapacidad médica"
+  },
+  {
+    "query": "No puedo conectarme a la VPN, ¿qué debo hacer?",
+    "expected_intent": "tech",
+    "description": "Problema de conectividad VPN"
+  },
+  {
+    "query": "Olvidé mi contraseña y no puedo acceder a los sistemas",
+    "expected_intent": "tech",
+    "description": "Reset de contraseña corporativa"
+  },
+  {
+    "query": "¿Cómo solicito un laptop nuevo para mi trabajo?",
+    "expected_intent": "tech",
+    "description": "Solicitud de equipo de hardware"
+  },
+  {
+    "query": "Mi computador se apaga solo de repente, ¿qué hago?",
+    "expected_intent": "tech",
+    "description": "Problema de hardware - apagado inesperado"
+  },
+  {
+    "query": "¿Cómo solicito el reembolso de gastos de un viaje de negocio?",
+    "expected_intent": "finance",
+    "description": "Proceso de reembolso de gastos"
+  },
+  {
+    "query": "¿Cuándo se deposita el salario cada mes?",
+    "expected_intent": "finance",
+    "description": "Pregunta sobre fecha de pago de nómina"
+  },
+  {
+    "query": "Necesito solicitar un anticipo de salario por una emergencia",
+    "expected_intent": "finance",
+    "description": "Solicitud de anticipo de nómina"
+  },
+  {
+    "query": "¿Cuál es el horario de atención del restaurante de la empresa?",
+    "expected_intent": "unknown",
+    "description": "Caso borde - pregunta fuera de los dominios disponibles"
+  }
+]
